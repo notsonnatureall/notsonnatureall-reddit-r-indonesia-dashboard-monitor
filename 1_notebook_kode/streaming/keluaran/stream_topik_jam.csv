@@ -1,0 +1,173 @@
+window_start,window_end,topik_label,n_komentar
+2026-11-01 00:00:00,2026-11-01 01:00:00,"Politik, Ekonomi & Kebijakan",49
+2026-11-01 00:00:00,2026-11-01 01:00:00,"Belanja, Gadget & Hiburan",20
+2026-11-01 00:00:00,2026-11-01 01:00:00,"Digital, Perbankan & Media Sosial",14
+2026-11-01 00:00:00,2026-11-01 01:00:00,"Agama, Sejarah & Geopolitik",4
+2026-11-01 00:00:00,2026-11-01 01:00:00,Kesehatan & Rumah Tangga,4
+2026-11-01 00:00:00,2026-11-01 01:00:00,"Hukum, Kriminal & Lalu Lintas",3
+2026-11-01 00:00:00,2026-11-01 01:00:00,"Kota, Transportasi & Infrastruktur",2
+2026-11-01 01:00:00,2026-11-01 02:00:00,"Politik, Ekonomi & Kebijakan",21
+2026-11-01 01:00:00,2026-11-01 02:00:00,"Belanja, Gadget & Hiburan",17
+2026-11-01 01:00:00,2026-11-01 02:00:00,"Digital, Perbankan & Media Sosial",8
+2026-11-01 01:00:00,2026-11-01 02:00:00,"Kota, Transportasi & Infrastruktur",3
+2026-11-01 01:00:00,2026-11-01 02:00:00,"Agama, Sejarah & Geopolitik",3
+2026-11-01 01:00:00,2026-11-01 02:00:00,"Hukum, Kriminal & Lalu Lintas",2
+2026-11-01 01:00:00,2026-11-01 02:00:00,Kesehatan & Rumah Tangga,2
+2026-11-01 01:00:00,2026-11-01 02:00:00,Kerja & Pendidikan,1
+2026-11-01 01:00:00,2026-11-01 02:00:00,Keluarga & Relasi,1
+2026-11-01 02:00:00,2026-11-01 03:00:00,"Politik, Ekonomi & Kebijakan",17
+2026-11-01 02:00:00,2026-11-01 03:00:00,"Belanja, Gadget & Hiburan",6
+2026-11-01 02:00:00,2026-11-01 03:00:00,"Kota, Transportasi & Infrastruktur",5
+2026-11-01 02:00:00,2026-11-01 03:00:00,"Hukum, Kriminal & Lalu Lintas",2
+2026-11-01 02:00:00,2026-11-01 03:00:00,Keluarga & Relasi,2
+2026-11-01 02:00:00,2026-11-01 03:00:00,"Digital, Perbankan & Media Sosial",2
+2026-11-01 02:00:00,2026-11-01 03:00:00,Makanan & Minuman,1
+2026-11-01 02:00:00,2026-11-01 03:00:00,Kerja & Pendidikan,1
+2026-11-01 02:00:00,2026-11-01 03:00:00,Kesehatan & Rumah Tangga,1
+2026-11-01 03:00:00,2026-11-01 04:00:00,"Politik, Ekonomi & Kebijakan",7
+2026-11-01 03:00:00,2026-11-01 04:00:00,"Belanja, Gadget & Hiburan",5
+2026-11-01 03:00:00,2026-11-01 04:00:00,"Digital, Perbankan & Media Sosial",4
+2026-11-01 03:00:00,2026-11-01 04:00:00,"Hukum, Kriminal & Lalu Lintas",4
+2026-11-01 03:00:00,2026-11-01 04:00:00,"Agama, Sejarah & Geopolitik",2
+2026-11-01 03:00:00,2026-11-01 04:00:00,"Kota, Transportasi & Infrastruktur",2
+2026-11-01 04:00:00,2026-11-01 05:00:00,"Politik, Ekonomi & Kebijakan",16
+2026-11-01 04:00:00,2026-11-01 05:00:00,"Belanja, Gadget & Hiburan",4
+2026-11-01 04:00:00,2026-11-01 05:00:00,"Digital, Perbankan & Media Sosial",3
+2026-11-01 04:00:00,2026-11-01 05:00:00,"Agama, Sejarah & Geopolitik",2
+2026-11-01 04:00:00,2026-11-01 05:00:00,"Kota, Transportasi & Infrastruktur",1
+2026-11-01 04:00:00,2026-11-01 05:00:00,"Hukum, Kriminal & Lalu Lintas",1
+2026-11-01 05:00:00,2026-11-01 06:00:00,"Politik, Ekonomi & Kebijakan",26
+2026-11-01 05:00:00,2026-11-01 06:00:00,"Belanja, Gadget & Hiburan",16
+2026-11-01 05:00:00,2026-11-01 06:00:00,"Agama, Sejarah & Geopolitik",4
+2026-11-01 05:00:00,2026-11-01 06:00:00,"Hukum, Kriminal & Lalu Lintas",3
+2026-11-01 05:00:00,2026-11-01 06:00:00,Kesehatan & Rumah Tangga,3
+2026-11-01 05:00:00,2026-11-01 06:00:00,"Digital, Perbankan & Media Sosial",3
+2026-11-01 05:00:00,2026-11-01 06:00:00,Makanan & Minuman,1
+2026-11-01 05:00:00,2026-11-01 06:00:00,"Kota, Transportasi & Infrastruktur",1
+2026-11-01 06:00:00,2026-11-01 07:00:00,"Politik, Ekonomi & Kebijakan",21
+2026-11-01 06:00:00,2026-11-01 07:00:00,"Belanja, Gadget & Hiburan",15
+2026-11-01 06:00:00,2026-11-01 07:00:00,"Digital, Perbankan & Media Sosial",8
+2026-11-01 06:00:00,2026-11-01 07:00:00,"Hukum, Kriminal & Lalu Lintas",4
+2026-11-01 06:00:00,2026-11-01 07:00:00,"Kota, Transportasi & Infrastruktur",3
+2026-11-01 06:00:00,2026-11-01 07:00:00,Keluarga & Relasi,1
+2026-11-01 07:00:00,2026-11-01 08:00:00,"Belanja, Gadget & Hiburan",32
+2026-11-01 07:00:00,2026-11-01 08:00:00,"Politik, Ekonomi & Kebijakan",30
+2026-11-01 07:00:00,2026-11-01 08:00:00,"Digital, Perbankan & Media Sosial",10
+2026-11-01 07:00:00,2026-11-01 08:00:00,"Hukum, Kriminal & Lalu Lintas",8
+2026-11-01 07:00:00,2026-11-01 08:00:00,"Agama, Sejarah & Geopolitik",6
+2026-11-01 07:00:00,2026-11-01 08:00:00,"Kota, Transportasi & Infrastruktur",4
+2026-11-01 07:00:00,2026-11-01 08:00:00,Makanan & Minuman,1
+2026-11-01 08:00:00,2026-11-01 09:00:00,"Politik, Ekonomi & Kebijakan",40
+2026-11-01 08:00:00,2026-11-01 09:00:00,"Belanja, Gadget & Hiburan",34
+2026-11-01 08:00:00,2026-11-01 09:00:00,"Digital, Perbankan & Media Sosial",13
+2026-11-01 08:00:00,2026-11-01 09:00:00,"Kota, Transportasi & Infrastruktur",10
+2026-11-01 08:00:00,2026-11-01 09:00:00,"Hukum, Kriminal & Lalu Lintas",8
+2026-11-01 08:00:00,2026-11-01 09:00:00,"Agama, Sejarah & Geopolitik",8
+2026-11-01 08:00:00,2026-11-01 09:00:00,Kesehatan & Rumah Tangga,2
+2026-11-01 08:00:00,2026-11-01 09:00:00,Keluarga & Relasi,2
+2026-11-01 08:00:00,2026-11-01 09:00:00,Makanan & Minuman,1
+2026-11-01 09:00:00,2026-11-01 10:00:00,"Politik, Ekonomi & Kebijakan",52
+2026-11-01 09:00:00,2026-11-01 10:00:00,"Belanja, Gadget & Hiburan",49
+2026-11-01 09:00:00,2026-11-01 10:00:00,"Agama, Sejarah & Geopolitik",15
+2026-11-01 09:00:00,2026-11-01 10:00:00,"Hukum, Kriminal & Lalu Lintas",14
+2026-11-01 09:00:00,2026-11-01 10:00:00,"Digital, Perbankan & Media Sosial",7
+2026-11-01 09:00:00,2026-11-01 10:00:00,Kesehatan & Rumah Tangga,4
+2026-11-01 09:00:00,2026-11-01 10:00:00,"Kota, Transportasi & Infrastruktur",3
+2026-11-01 09:00:00,2026-11-01 10:00:00,Makanan & Minuman,1
+2026-11-01 10:00:00,2026-11-01 11:00:00,"Belanja, Gadget & Hiburan",54
+2026-11-01 10:00:00,2026-11-01 11:00:00,"Hukum, Kriminal & Lalu Lintas",53
+2026-11-01 10:00:00,2026-11-01 11:00:00,"Politik, Ekonomi & Kebijakan",34
+2026-11-01 10:00:00,2026-11-01 11:00:00,"Digital, Perbankan & Media Sosial",28
+2026-11-01 10:00:00,2026-11-01 11:00:00,"Agama, Sejarah & Geopolitik",19
+2026-11-01 10:00:00,2026-11-01 11:00:00,Kesehatan & Rumah Tangga,14
+2026-11-01 10:00:00,2026-11-01 11:00:00,Keluarga & Relasi,1
+2026-11-01 10:00:00,2026-11-01 11:00:00,"Kota, Transportasi & Infrastruktur",1
+2026-11-01 11:00:00,2026-11-01 12:00:00,"Belanja, Gadget & Hiburan",54
+2026-11-01 11:00:00,2026-11-01 12:00:00,"Politik, Ekonomi & Kebijakan",41
+2026-11-01 11:00:00,2026-11-01 12:00:00,"Digital, Perbankan & Media Sosial",25
+2026-11-01 11:00:00,2026-11-01 12:00:00,"Hukum, Kriminal & Lalu Lintas",24
+2026-11-01 11:00:00,2026-11-01 12:00:00,"Kota, Transportasi & Infrastruktur",11
+2026-11-01 11:00:00,2026-11-01 12:00:00,Kesehatan & Rumah Tangga,11
+2026-11-01 11:00:00,2026-11-01 12:00:00,"Agama, Sejarah & Geopolitik",9
+2026-11-01 11:00:00,2026-11-01 12:00:00,Kerja & Pendidikan,2
+2026-11-01 11:00:00,2026-11-01 12:00:00,Keluarga & Relasi,2
+2026-11-01 12:00:00,2026-11-01 13:00:00,"Belanja, Gadget & Hiburan",79
+2026-11-01 12:00:00,2026-11-01 13:00:00,"Digital, Perbankan & Media Sosial",56
+2026-11-01 12:00:00,2026-11-01 13:00:00,"Politik, Ekonomi & Kebijakan",31
+2026-11-01 12:00:00,2026-11-01 13:00:00,Kesehatan & Rumah Tangga,23
+2026-11-01 12:00:00,2026-11-01 13:00:00,"Hukum, Kriminal & Lalu Lintas",13
+2026-11-01 12:00:00,2026-11-01 13:00:00,Kerja & Pendidikan,11
+2026-11-01 12:00:00,2026-11-01 13:00:00,"Agama, Sejarah & Geopolitik",4
+2026-11-01 12:00:00,2026-11-01 13:00:00,"Kota, Transportasi & Infrastruktur",3
+2026-11-01 13:00:00,2026-11-01 14:00:00,"Digital, Perbankan & Media Sosial",54
+2026-11-01 13:00:00,2026-11-01 14:00:00,"Belanja, Gadget & Hiburan",45
+2026-11-01 13:00:00,2026-11-01 14:00:00,Kesehatan & Rumah Tangga,27
+2026-11-01 13:00:00,2026-11-01 14:00:00,"Politik, Ekonomi & Kebijakan",14
+2026-11-01 13:00:00,2026-11-01 14:00:00,"Hukum, Kriminal & Lalu Lintas",13
+2026-11-01 13:00:00,2026-11-01 14:00:00,Kerja & Pendidikan,11
+2026-11-01 13:00:00,2026-11-01 14:00:00,"Kota, Transportasi & Infrastruktur",10
+2026-11-01 13:00:00,2026-11-01 14:00:00,"Agama, Sejarah & Geopolitik",2
+2026-11-01 14:00:00,2026-11-01 15:00:00,"Politik, Ekonomi & Kebijakan",66
+2026-11-01 14:00:00,2026-11-01 15:00:00,"Belanja, Gadget & Hiburan",38
+2026-11-01 14:00:00,2026-11-01 15:00:00,"Digital, Perbankan & Media Sosial",24
+2026-11-01 14:00:00,2026-11-01 15:00:00,Kesehatan & Rumah Tangga,15
+2026-11-01 14:00:00,2026-11-01 15:00:00,Kerja & Pendidikan,14
+2026-11-01 14:00:00,2026-11-01 15:00:00,"Kota, Transportasi & Infrastruktur",7
+2026-11-01 14:00:00,2026-11-01 15:00:00,"Hukum, Kriminal & Lalu Lintas",5
+2026-11-01 14:00:00,2026-11-01 15:00:00,Makanan & Minuman,1
+2026-11-01 15:00:00,2026-11-01 16:00:00,"Politik, Ekonomi & Kebijakan",57
+2026-11-01 15:00:00,2026-11-01 16:00:00,"Belanja, Gadget & Hiburan",24
+2026-11-01 15:00:00,2026-11-01 16:00:00,"Agama, Sejarah & Geopolitik",21
+2026-11-01 15:00:00,2026-11-01 16:00:00,"Digital, Perbankan & Media Sosial",17
+2026-11-01 15:00:00,2026-11-01 16:00:00,"Hukum, Kriminal & Lalu Lintas",15
+2026-11-01 15:00:00,2026-11-01 16:00:00,"Kota, Transportasi & Infrastruktur",3
+2026-11-01 15:00:00,2026-11-01 16:00:00,Kesehatan & Rumah Tangga,3
+2026-11-01 15:00:00,2026-11-01 16:00:00,Kerja & Pendidikan,3
+2026-11-01 15:00:00,2026-11-01 16:00:00,Makanan & Minuman,2
+2026-11-01 15:00:00,2026-11-01 16:00:00,Keluarga & Relasi,1
+2026-11-01 16:00:00,2026-11-01 17:00:00,"Belanja, Gadget & Hiburan",45
+2026-11-01 16:00:00,2026-11-01 17:00:00,"Agama, Sejarah & Geopolitik",32
+2026-11-01 16:00:00,2026-11-01 17:00:00,"Politik, Ekonomi & Kebijakan",21
+2026-11-01 16:00:00,2026-11-01 17:00:00,"Hukum, Kriminal & Lalu Lintas",20
+2026-11-01 16:00:00,2026-11-01 17:00:00,"Digital, Perbankan & Media Sosial",18
+2026-11-01 16:00:00,2026-11-01 17:00:00,Keluarga & Relasi,10
+2026-11-01 16:00:00,2026-11-01 17:00:00,"Kota, Transportasi & Infrastruktur",3
+2026-11-01 16:00:00,2026-11-01 17:00:00,Kesehatan & Rumah Tangga,1
+2026-11-01 16:00:00,2026-11-01 17:00:00,Kerja & Pendidikan,1
+2026-11-01 17:00:00,2026-11-01 18:00:00,"Belanja, Gadget & Hiburan",49
+2026-11-01 17:00:00,2026-11-01 18:00:00,"Politik, Ekonomi & Kebijakan",34
+2026-11-01 17:00:00,2026-11-01 18:00:00,"Agama, Sejarah & Geopolitik",24
+2026-11-01 17:00:00,2026-11-01 18:00:00,"Digital, Perbankan & Media Sosial",10
+2026-11-01 17:00:00,2026-11-01 18:00:00,"Hukum, Kriminal & Lalu Lintas",8
+2026-11-01 17:00:00,2026-11-01 18:00:00,Kesehatan & Rumah Tangga,5
+2026-11-01 17:00:00,2026-11-01 18:00:00,Keluarga & Relasi,5
+2026-11-01 17:00:00,2026-11-01 18:00:00,Kerja & Pendidikan,1
+2026-11-01 18:00:00,2026-11-01 19:00:00,"Politik, Ekonomi & Kebijakan",53
+2026-11-01 18:00:00,2026-11-01 19:00:00,"Belanja, Gadget & Hiburan",42
+2026-11-01 18:00:00,2026-11-01 19:00:00,"Agama, Sejarah & Geopolitik",19
+2026-11-01 18:00:00,2026-11-01 19:00:00,"Digital, Perbankan & Media Sosial",17
+2026-11-01 18:00:00,2026-11-01 19:00:00,Kesehatan & Rumah Tangga,8
+2026-11-01 18:00:00,2026-11-01 19:00:00,"Hukum, Kriminal & Lalu Lintas",7
+2026-11-01 18:00:00,2026-11-01 19:00:00,Kerja & Pendidikan,4
+2026-11-01 18:00:00,2026-11-01 19:00:00,"Kota, Transportasi & Infrastruktur",3
+2026-11-01 18:00:00,2026-11-01 19:00:00,Keluarga & Relasi,2
+2026-11-01 19:00:00,2026-11-01 20:00:00,"Kota, Transportasi & Infrastruktur",48
+2026-11-01 19:00:00,2026-11-01 20:00:00,"Belanja, Gadget & Hiburan",48
+2026-11-01 19:00:00,2026-11-01 20:00:00,"Politik, Ekonomi & Kebijakan",39
+2026-11-01 19:00:00,2026-11-01 20:00:00,"Agama, Sejarah & Geopolitik",20
+2026-11-01 19:00:00,2026-11-01 20:00:00,"Hukum, Kriminal & Lalu Lintas",9
+2026-11-01 19:00:00,2026-11-01 20:00:00,"Digital, Perbankan & Media Sosial",8
+2026-11-01 19:00:00,2026-11-01 20:00:00,Keluarga & Relasi,6
+2026-11-01 19:00:00,2026-11-01 20:00:00,Makanan & Minuman,3
+2026-11-01 19:00:00,2026-11-01 20:00:00,Tidak Terklasifikasi,1
+2026-11-01 19:00:00,2026-11-01 20:00:00,Kesehatan & Rumah Tangga,1
+2026-11-01 19:00:00,2026-11-01 20:00:00,Kerja & Pendidikan,1
+2026-11-01 20:00:00,2026-11-01 21:00:00,"Politik, Ekonomi & Kebijakan",73
+2026-11-01 20:00:00,2026-11-01 21:00:00,"Belanja, Gadget & Hiburan",28
+2026-11-01 20:00:00,2026-11-01 21:00:00,"Kota, Transportasi & Infrastruktur",13
+2026-11-01 20:00:00,2026-11-01 21:00:00,"Digital, Perbankan & Media Sosial",10
+2026-11-01 20:00:00,2026-11-01 21:00:00,"Hukum, Kriminal & Lalu Lintas",7
+2026-11-01 20:00:00,2026-11-01 21:00:00,"Agama, Sejarah & Geopolitik",4
+2026-11-01 20:00:00,2026-11-01 21:00:00,Kesehatan & Rumah Tangga,4
+2026-11-01 20:00:00,2026-11-01 21:00:00,Makanan & Minuman,1
+2026-11-01 20:00:00,2026-11-01 21:00:00,Keluarga & Relasi,1

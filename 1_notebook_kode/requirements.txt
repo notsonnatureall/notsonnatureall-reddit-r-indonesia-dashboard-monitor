@@ -1,0 +1,14 @@
+pyspark==3.5.3
+pyarrow
+pandas
+numpy
+pyyaml
+statsmodels
+scikit-learn
+psycopg2-binary
+sqlalchemy
+requests
+PySastrawi
+nltk
+matplotlib
+jupyter

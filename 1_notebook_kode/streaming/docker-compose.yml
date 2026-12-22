@@ -1,0 +1,39 @@
+# Jalankan dari folder streaming/ :  docker compose up -d
+#   Jupyter  : http://localhost:8890  (token: abd)
+#   Postgres : localhost:5433  db=abd user=abd password=abd123
+# Port dibedakan dari docker-compose.yml di root agar tidak bentrok.
+name: abd-streaming
+services:
+  spark:
+    image: quay.io/jupyter/pyspark-notebook:spark-3.5.3
+    container_name: abd-stream-spark
+    ports:
+      - "127.0.0.1:8890:8888"
+      - "127.0.0.1:4041:4040"
+    environment:
+      JUPYTER_TOKEN: abd
+      PG_HOST: postgres
+    volumes:
+      - .:/home/jovyan/work
+    working_dir: /home/jovyan/work
+    depends_on:
+      postgres:
+        condition: service_healthy
+  postgres:
+    image: postgres:16
+    container_name: abd-stream-postgres
+    environment:
+      POSTGRES_DB: abd
+      POSTGRES_USER: abd
+      POSTGRES_PASSWORD: abd123
+    ports:
+      - "127.0.0.1:5433:5432"
+    volumes:
+      - pgdata:/var/lib/postgresql/data
+      - ./sql:/docker-entrypoint-initdb.d:ro
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U abd -d abd"]
+      interval: 3s
+      retries: 20
+volumes:
+  pgdata:

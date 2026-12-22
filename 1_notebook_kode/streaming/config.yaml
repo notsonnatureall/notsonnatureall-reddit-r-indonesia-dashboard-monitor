@@ -1,0 +1,16 @@
+# Pengaturan streaming, waktu keluaran WIB.
+zona_waktu: "Asia/Jakarta"
+salt_author: "abd-kelompok1-2026"     # sama dengan config.yaml proyek, jangan diubah
+
+streaming:
+  watermark: "2 hours"                # data yang telat lebih dari ini dibuang
+  window: "1 hour"                    # lebar jendela hitung
+  file_per_batch: 1                   # 1 file landing = 1 batch
+
+# Akun bot yang namanya tidak berakhiran "bot" (dari notebook 02, BOT_TAMBAHAN)
+bot_tambahan:
+  - "205601509f5f472c6197bc8df153c69352f92b3c2ee56d6ebe80ba5e2e54fd96"
+
+spark:
+  driver_memory: "3g"
+  shuffle_partitions: 4

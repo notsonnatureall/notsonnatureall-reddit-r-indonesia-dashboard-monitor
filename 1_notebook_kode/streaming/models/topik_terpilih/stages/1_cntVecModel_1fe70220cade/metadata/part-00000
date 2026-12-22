@@ -1,0 +1,1 @@
+{"class":"org.apache.spark.ml.feature.CountVectorizerModel","timestamp":1797860907569,"sparkVersion":"3.5.3","uid":"cntVecModel_1fe70220cade","paramMap":{"inputCol":"tokens_topik","vocabSize":20000,"outputCol":"tf"},"defaultParamMap":{"vocabSize":262144,"binary":false,"minDF":1.0,"minTF":1.0,"outputCol":"CountVectorizerModel_b88c3a714e94__output","maxDF":9.223372036854776E18}}

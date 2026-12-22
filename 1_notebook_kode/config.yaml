@@ -1,0 +1,44 @@
+# Konfigurasi Kelompok 1, path dihitung dari root proyek
+periode:
+  mulai: "2023-12-01"      # inklusif, WIB
+  akhir: "2026-12-01"      # eksklusif, WIB
+zona_waktu: "Asia/Jakarta"
+seed: 42
+
+# Salt untuk hash username. Jangan diubah agar hash akun konsisten antar tabel.
+salt_author: "abd-kelompok1-2026"
+
+raw:
+  posts:
+    - "r_Indonesia_posts.jsonl"
+    - "r_indonesia_posts_2026_.jsonl"
+    - "data_reddit/raw_json/posts/*.jsonl"
+  comments:
+    - "r_indonesia_comments_parttiga.jsonl"
+    - "r_indonesia_comments_2026.jsonl"
+    - "data_reddit/raw_json/comments/*.jsonl"
+    # unduhan Des 2023 - Des 2024 ditaruh di data_reddit/raw_json/comments/
+
+output:
+  bronze: "data/bronze"
+  sample: "data/sample"
+  bulan_sample: "2026-11"
+
+spark:
+  driver_memory: "5g"
+  shuffle_partitions: 64
+
+# Model topik (notebook 03, src/topik.py)
+topik:
+  k_dicoba: [6, 8, 10, 12]
+  k_terpilih: 10
+  model_terpilih: "lda"        # "lda" atau "kmeans"; dipakai streaming dan data mart
+  vocab_size: 20000
+  min_df: 20                   # kata harus muncul di >= 20 dokumen
+  max_df: 0.5                  # kata di > 50% dokumen dibuang
+  lda_iterasi: 100
+  lda_subsampling: 0.1
+  lda_learning_offset: 10      # bawaan Spark 1024 terlalu lambat untuk 100 iterasi
+  lda_learning_decay: 0.7
+  lda_alpha: 0.05              # semakin kecil, dokumen semakin fokus ke sedikit topik
+  lda_eta: 0.01                # semakin kecil, kata kunci topik semakin khas

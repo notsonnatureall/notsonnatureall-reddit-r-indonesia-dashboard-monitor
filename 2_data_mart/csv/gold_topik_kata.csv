@@ -1,0 +1,501 @@
+model,topik_id,topik_label,kata,bobot,peringkat
+lda,0,"Kota, Transportasi & Infrastruktur",jakarta,0.024127505503035516,1
+lda,0,"Kota, Transportasi & Infrastruktur",kota,0.018274420708632045,2
+lda,0,"Kota, Transportasi & Infrastruktur",jalan,0.01445054720123776,3
+lda,0,"Kota, Transportasi & Infrastruktur",daerah,0.012277581706659206,4
+lda,0,"Kota, Transportasi & Infrastruktur",rumah,0.0101637657042621,5
+lda,0,"Kota, Transportasi & Infrastruktur",kereta,0.009828983111334457,6
+lda,0,"Kota, Transportasi & Infrastruktur",jawa,0.008655014192822118,7
+lda,0,"Kota, Transportasi & Infrastruktur",bandung,0.00606336136873793,8
+lda,0,"Kota, Transportasi & Infrastruktur",surabaya,0.005572549981966042,9
+lda,0,"Kota, Transportasi & Infrastruktur",bali,0.0047405725893193,10
+lda,0,"Kota, Transportasi & Infrastruktur",tanah,0.004677210337773841,11
+lda,0,"Kota, Transportasi & Infrastruktur",transportasi,0.004610996254555064,12
+lda,0,"Kota, Transportasi & Infrastruktur",macet,0.004396375441643984,13
+lda,0,"Kota, Transportasi & Infrastruktur",bus,0.004247752480689045,14
+lda,0,"Kota, Transportasi & Infrastruktur",yogyakarta,0.0040890302431639035,15
+lda,0,"Kota, Transportasi & Infrastruktur",mobil,0.004031967951254632,16
+lda,0,"Kota, Transportasi & Infrastruktur",pulau,0.003963292010367922,17
+lda,0,"Kota, Transportasi & Infrastruktur",stasiun,0.0038794221204989086,18
+lda,0,"Kota, Transportasi & Infrastruktur",perjalanan,0.003674682329838978,19
+lda,0,"Kota, Transportasi & Infrastruktur",jalur,0.0036710818666803226,20
+lda,0,"Kota, Transportasi & Infrastruktur",air,0.0035275915192311547,21
+lda,0,"Kota, Transportasi & Infrastruktur",tol,0.0033655525115700805,22
+lda,0,"Kota, Transportasi & Infrastruktur",ikn,0.0029864749254670795,23
+lda,0,"Kota, Transportasi & Infrastruktur",krl,0.0028748740501561704,24
+lda,0,"Kota, Transportasi & Infrastruktur",warga,0.002812155892000133,25
+lda,1,"Politik, Ekonomi & Kebijakan",pemerintah,0.013822252013424581,1
+lda,1,"Politik, Ekonomi & Kebijakan",negara,0.011760812555334857,2
+lda,1,"Politik, Ekonomi & Kebijakan",prabowo,0.008909086221919212,3
+lda,1,"Politik, Ekonomi & Kebijakan",uang,0.007302177326879119,4
+lda,1,"Politik, Ekonomi & Kebijakan",jokowi,0.0072187651323972046,5
+lda,1,"Politik, Ekonomi & Kebijakan",presiden,0.007126638687839809,6
+lda,1,"Politik, Ekonomi & Kebijakan",mbg,0.006354803256719737,7
+lda,1,"Politik, Ekonomi & Kebijakan",pajak,0.005861807769324474,8
+lda,1,"Politik, Ekonomi & Kebijakan",rakyat,0.0055839851028377,9
+lda,1,"Politik, Ekonomi & Kebijakan",ekonomi,0.005299413777232543,10
+lda,1,"Politik, Ekonomi & Kebijakan",masyarakat,0.0044189707024454876,11
+lda,1,"Politik, Ekonomi & Kebijakan",politik,0.0041062381027686555,12
+lda,1,"Politik, Ekonomi & Kebijakan",korupsi,0.003947958375534659,13
+lda,1,"Politik, Ekonomi & Kebijakan",masalah,0.0038884006652941286,14
+lda,1,"Politik, Ekonomi & Kebijakan",program,0.003793039062824989,15
+lda,1,"Politik, Ekonomi & Kebijakan",dewan,0.0034208037755303258,16
+lda,1,"Politik, Ekonomi & Kebijakan",kebijakan,0.00321727947529973,17
+lda,1,"Politik, Ekonomi & Kebijakan",menteri,0.003168539837728444,18
+lda,1,"Politik, Ekonomi & Kebijakan",harga,0.003140171162775243,19
+lda,1,"Politik, Ekonomi & Kebijakan",anggaran,0.003092308345142696,20
+lda,1,"Politik, Ekonomi & Kebijakan",partai,0.003014829314258034,21
+lda,1,"Politik, Ekonomi & Kebijakan",rp,0.003013294815579341,22
+lda,1,"Politik, Ekonomi & Kebijakan",pejabat,0.0029028710762708477,23
+lda,1,"Politik, Ekonomi & Kebijakan",daerah,0.002791641010757297,24
+lda,1,"Politik, Ekonomi & Kebijakan",demo,0.0027393847525742734,25
+lda,2,"Agama, Sejarah & Geopolitik",negara,0.01281289772108143,1
+lda,2,"Agama, Sejarah & Geopolitik",agama,0.01048334921600562,2
+lda,2,"Agama, Sejarah & Geopolitik",islam,0.005698779899912534,3
+lda,2,"Agama, Sejarah & Geopolitik",muslim,0.004487419326463234,4
+lda,2,"Agama, Sejarah & Geopolitik",politik,0.004354770162332323,5
+lda,2,"Agama, Sejarah & Geopolitik",perang,0.004250127582948055,6
+lda,2,"Agama, Sejarah & Geopolitik",bahasa,0.004172031897502405,7
+lda,2,"Agama, Sejarah & Geopolitik",pemerintah,0.0037039938364705036,8
+lda,2,"Agama, Sejarah & Geopolitik",israel,0.003634554746360378,9
+lda,2,"Agama, Sejarah & Geopolitik",jawa,0.003546605557763657,10
+lda,2,"Agama, Sejarah & Geopolitik",dunia,0.0035381624194272395,11
+lda,2,"Agama, Sejarah & Geopolitik",masalah,0.0032087625165002835,12
+lda,2,"Agama, Sejarah & Geopolitik",malaysia,0.0030208749206993265,13
+lda,2,"Agama, Sejarah & Geopolitik",china,0.002609080558449336,14
+lda,2,"Agama, Sejarah & Geopolitik",belanda,0.0025781585758151673,15
+lda,2,"Agama, Sejarah & Geopolitik",chinese,0.002563637236352716,16
+lda,2,"Agama, Sejarah & Geopolitik",tuhan,0.0024572721211261277,17
+lda,2,"Agama, Sejarah & Geopolitik",militer,0.0023757414214208,18
+lda,2,"Agama, Sejarah & Geopolitik",papua,0.002326206255429437,19
+lda,2,"Agama, Sejarah & Geopolitik",anies,0.002238388344087686,20
+lda,2,"Agama, Sejarah & Geopolitik",budaya,0.0022114452482698502,21
+lda,2,"Agama, Sejarah & Geopolitik",masyarakat,0.0021353104527345457,22
+lda,2,"Agama, Sejarah & Geopolitik",benci,0.002042067993470234,23
+lda,2,"Agama, Sejarah & Geopolitik",hidup,0.0020367387588673433,24
+lda,2,"Agama, Sejarah & Geopolitik",chindo,0.0020317406422539664,25
+lda,3,"Digital, Perbankan & Media Sosial",ai,0.011084813159209894,1
+lda,3,"Digital, Perbankan & Media Sosial",akun,0.007033110356398536,2
+lda,3,"Digital, Perbankan & Media Sosial",bahasa,0.006049780296583727,3
+lda,3,"Digital, Perbankan & Media Sosial",data,0.005543858090052878,4
+lda,3,"Digital, Perbankan & Media Sosial",bank,0.005282482703355782,5
+lda,3,"Digital, Perbankan & Media Sosial",inggris,0.0048763495388651976,6
+lda,3,"Digital, Perbankan & Media Sosial",uang,0.004609270250778421,7
+lda,3,"Digital, Perbankan & Media Sosial",bayar,0.004545832148520706,8
+lda,3,"Digital, Perbankan & Media Sosial",video,0.004014709514381975,9
+lda,3,"Digital, Perbankan & Media Sosial",internet,0.003778984879899889,10
+lda,3,"Digital, Perbankan & Media Sosial",google,0.0037784001555816976,11
+lda,3,"Digital, Perbankan & Media Sosial",app,0.0036336421574515378,12
+lda,3,"Digital, Perbankan & Media Sosial",situs,0.0035619912012765063,13
+lda,3,"Digital, Perbankan & Media Sosial",twitter,0.003526166261136496,14
+lda,3,"Digital, Perbankan & Media Sosial",masalah,0.003331327712671513,15
+lda,3,"Digital, Perbankan & Media Sosial",berita,0.0032009899917138655,16
+lda,3,"Digital, Perbankan & Media Sosial",online,0.0031970136647586408,17
+lda,3,"Digital, Perbankan & Media Sosial",media,0.003014889490286803,18
+lda,3,"Digital, Perbankan & Media Sosial",foto,0.002906169074272758,19
+lda,3,"Digital, Perbankan & Media Sosial",konten,0.0028063196417886867,20
+lda,3,"Digital, Perbankan & Media Sosial",aplikasi,0.0025962785523569467,21
+lda,3,"Digital, Perbankan & Media Sosial",kartu,0.002531894317443609,22
+lda,3,"Digital, Perbankan & Media Sosial",qris,0.002529473866330032,23
+lda,3,"Digital, Perbankan & Media Sosial",telepon,0.002363709868606155,24
+lda,3,"Digital, Perbankan & Media Sosial",hp,0.0023558789420128914,25
+lda,4,Makanan & Minuman,makan,0.02463450880128672,1
+lda,4,Makanan & Minuman,makanan,0.020794727383955658,2
+lda,4,Makanan & Minuman,beli,0.01206089670489402,3
+lda,4,Makanan & Minuman,nasi,0.011466485813056608,4
+lda,4,Makanan & Minuman,ayam,0.009100001812433938,5
+lda,4,Makanan & Minuman,kopi,0.007806787952317812,6
+lda,4,Makanan & Minuman,harga,0.0073446867357323834,7
+lda,4,Makanan & Minuman,goreng,0.0058084996258731866,8
+lda,4,Makanan & Minuman,mie,0.005435331052731615,9
+lda,4,Makanan & Minuman,murah,0.005287112557153459,10
+lda,4,Makanan & Minuman,indomie,0.004779801520353903,11
+lda,4,Makanan & Minuman,susu,0.004766903640683224,12
+lda,4,Makanan & Minuman,mahal,0.0046465461652882385,13
+lda,4,Makanan & Minuman,bali,0.004597427001996911,14
+lda,4,Makanan & Minuman,rumah,0.004156832541841432,15
+lda,4,Makanan & Minuman,teh,0.003327191128956687,16
+lda,4,Makanan & Minuman,air,0.003264337031696768,17
+lda,4,Makanan & Minuman,jakarta,0.003216140281579856,18
+lda,4,Makanan & Minuman,hotel,0.003209328152577007,19
+lda,4,Makanan & Minuman,masak,0.0031484315435587923,20
+lda,4,Makanan & Minuman,minum,0.003113294428198884,21
+lda,4,Makanan & Minuman,daging,0.003051920428727296,22
+lda,4,Makanan & Minuman,babi,0.0030511856212230852,23
+lda,4,Makanan & Minuman,manis,0.0029807404541953427,24
+lda,4,Makanan & Minuman,uang,0.0029703057284392116,25
+lda,5,Kesehatan & Rumah Tangga,dokter,0.011236135214134269,1
+lda,5,Kesehatan & Rumah Tangga,air,0.011051635456880779,2
+lda,5,Kesehatan & Rumah Tangga,rumah,0.010122660018448661,3
+lda,5,Kesehatan & Rumah Tangga,tidur,0.0073388236480386075,4
+lda,5,Kesehatan & Rumah Tangga,sakit,0.0070220709992176375,5
+lda,5,Kesehatan & Rumah Tangga,bpjs,0.00652147832792261,6
+lda,5,Kesehatan & Rumah Tangga,minum,0.006163345414847283,7
+lda,5,Kesehatan & Rumah Tangga,obat,0.00559528507140726,8
+lda,5,Kesehatan & Rumah Tangga,makan,0.005341190762535128,9
+lda,5,Kesehatan & Rumah Tangga,beli,0.004931024449177538,10
+lda,5,Kesehatan & Rumah Tangga,rokok,0.004458316811519297,11
+lda,5,Kesehatan & Rumah Tangga,rs,0.004134532783093277,12
+lda,5,Kesehatan & Rumah Tangga,kesehatan,0.003930138245700142,13
+lda,5,Kesehatan & Rumah Tangga,kamar,0.0037446028691149715,14
+lda,5,Kesehatan & Rumah Tangga,jalan,0.00354877901193344,15
+lda,5,Kesehatan & Rumah Tangga,mandi,0.0034022592124808744,16
+lda,5,Kesehatan & Rumah Tangga,kerja,0.0033523156802474294,17
+lda,5,Kesehatan & Rumah Tangga,masalah,0.003345811344242312,18
+lda,5,Kesehatan & Rumah Tangga,panas,0.0032479241972453022,19
+lda,5,Kesehatan & Rumah Tangga,teman,0.0030364754886905,20
+lda,5,Kesehatan & Rumah Tangga,kucing,0.0028730370244315026,21
+lda,5,Kesehatan & Rumah Tangga,ac,0.0028516681575517988,22
+lda,5,Kesehatan & Rumah Tangga,bau,0.0027484339450150174,23
+lda,5,Kesehatan & Rumah Tangga,kaki,0.0026724557130171325,24
+lda,5,Kesehatan & Rumah Tangga,baju,0.002611925413827519,25
+lda,6,"Belanja, Gadget & Hiburan",beli,0.025246731643755772,1
+lda,6,"Belanja, Gadget & Hiburan",harga,0.012046348600141404,2
+lda,6,"Belanja, Gadget & Hiburan",game,0.01133261655627435,3
+lda,6,"Belanja, Gadget & Hiburan",barang,0.008623756981858141,4
+lda,6,"Belanja, Gadget & Hiburan",mobil,0.007779695957719729,5
+lda,6,"Belanja, Gadget & Hiburan",toko,0.005829993464381674,6
+lda,6,"Belanja, Gadget & Hiburan",murah,0.005822714164627451,7
+lda,6,"Belanja, Gadget & Hiburan",hp,0.00557425379486502,8
+lda,6,"Belanja, Gadget & Hiburan",mahal,0.005211277524576393,9
+lda,6,"Belanja, Gadget & Hiburan",menonton,0.004704146643528078,10
+lda,6,"Belanja, Gadget & Hiburan",film,0.004650280446467345,11
+lda,6,"Belanja, Gadget & Hiburan",laptop,0.004454815853233807,12
+lda,6,"Belanja, Gadget & Hiburan",pc,0.003986907947474753,13
+lda,6,"Belanja, Gadget & Hiburan",jual,0.0038170200186584667,14
+lda,6,"Belanja, Gadget & Hiburan",lagu,0.003645586883249589,15
+lda,6,"Belanja, Gadget & Hiburan",harganya,0.003633876794192761,16
+lda,6,"Belanja, Gadget & Hiburan",listrik,0.003551177207184057,17
+lda,6,"Belanja, Gadget & Hiburan",merek,0.0034829545631900392,18
+lda,6,"Belanja, Gadget & Hiburan",tv,0.0032017602331623585,19
+lda,6,"Belanja, Gadget & Hiburan",masalah,0.00308486179804042,20
+lda,6,"Belanja, Gadget & Hiburan",produk,0.0027996035827551006,21
+lda,6,"Belanja, Gadget & Hiburan",uang,0.002537856211098021,22
+lda,6,"Belanja, Gadget & Hiburan",iphone,0.0025141608161794796,23
+lda,6,"Belanja, Gadget & Hiburan",online,0.0024430504537015,24
+lda,6,"Belanja, Gadget & Hiburan",ev,0.002423509807724699,25
+lda,7,"Hukum, Kriminal & Lalu Lintas",polisi,0.013935177336212775,1
+lda,7,"Hukum, Kriminal & Lalu Lintas",mobil,0.010254807084620496,2
+lda,7,"Hukum, Kriminal & Lalu Lintas",motor,0.009927335388052298,3
+lda,7,"Hukum, Kriminal & Lalu Lintas",jalan,0.008447556879584678,4
+lda,7,"Hukum, Kriminal & Lalu Lintas",uang,0.007033323762787995,5
+lda,7,"Hukum, Kriminal & Lalu Lintas",korban,0.006805169832748858,6
+lda,7,"Hukum, Kriminal & Lalu Lintas",parkir,0.006468136423620787,7
+lda,7,"Hukum, Kriminal & Lalu Lintas",hukum,0.005710925937258029,8
+lda,7,"Hukum, Kriminal & Lalu Lintas",bayar,0.005016745645251308,9
+lda,7,"Hukum, Kriminal & Lalu Lintas",rumah,0.0048494264389482445,10
+lda,7,"Hukum, Kriminal & Lalu Lintas",pelaku,0.00395042065354559,11
+lda,7,"Hukum, Kriminal & Lalu Lintas",warga,0.003900881909542799,12
+lda,7,"Hukum, Kriminal & Lalu Lintas",video,0.003520657339139419,13
+lda,7,"Hukum, Kriminal & Lalu Lintas",anak,0.0032419636629996912,14
+lda,7,"Hukum, Kriminal & Lalu Lintas",masalah,0.0028247967252861576,15
+lda,7,"Hukum, Kriminal & Lalu Lintas",ormas,0.0028109947152049905,16
+lda,7,"Hukum, Kriminal & Lalu Lintas",viral,0.0027058846119853127,17
+lda,7,"Hukum, Kriminal & Lalu Lintas",berita,0.002600093641703841,18
+lda,7,"Hukum, Kriminal & Lalu Lintas",surat,0.002446920493361553,19
+lda,7,"Hukum, Kriminal & Lalu Lintas",bukti,0.002444828249545293,20
+lda,7,"Hukum, Kriminal & Lalu Lintas",daerah,0.0024292839860962866,21
+lda,7,"Hukum, Kriminal & Lalu Lintas",lapor,0.0024152665551448824,22
+lda,7,"Hukum, Kriminal & Lalu Lintas",aturan,0.0023225875011715436,23
+lda,7,"Hukum, Kriminal & Lalu Lintas",kendaraan,0.002305966387351152,24
+lda,7,"Hukum, Kriminal & Lalu Lintas",penjara,0.0022597647641536757,25
+lda,8,Keluarga & Relasi,anak,0.02432631442735306,1
+lda,8,Keluarga & Relasi,teman,0.014874618088539912,2
+lda,8,Keluarga & Relasi,perempuan,0.011796403079106118,3
+lda,8,Keluarga & Relasi,laki,0.010434646490355751,4
+lda,8,Keluarga & Relasi,hidup,0.010108409380853408,5
+lda,8,Keluarga & Relasi,keluarga,0.009745257773580243,6
+lda,8,Keluarga & Relasi,sekolah,0.008983690316037353,7
+lda,8,Keluarga & Relasi,orangtua,0.007620655246288376,8
+lda,8,Keluarga & Relasi,menikah,0.007002557831440559,9
+lda,8,Keluarga & Relasi,uang,0.006943143881288019,10
+lda,8,Keluarga & Relasi,rumah,0.006214280588733756,11
+lda,8,Keluarga & Relasi,masalah,0.005798604795977277,12
+lda,8,Keluarga & Relasi,kerja,0.0056425074063034585,13
+lda,8,Keluarga & Relasi,istri,0.005315445132634416,14
+lda,8,Keluarga & Relasi,tua,0.004635867540675196,15
+lda,8,Keluarga & Relasi,anaknya,0.003919878100053885,16
+lda,8,Keluarga & Relasi,umur,0.003462754666824643,17
+lda,8,Keluarga & Relasi,guru,0.0033996258037412306,18
+lda,8,Keluarga & Relasi,kelas,0.003389793038782386,19
+lda,8,Keluarga & Relasi,cerita,0.0031996398378516546,20
+lda,8,Keluarga & Relasi,berbicara,0.0029722748493602406,21
+lda,8,Keluarga & Relasi,kuliah,0.002913287903136443,22
+lda,8,Keluarga & Relasi,belajar,0.0028355612550656694,23
+lda,8,Keluarga & Relasi,makan,0.0026797044769037133,24
+lda,8,Keluarga & Relasi,smp,0.002626734124745184,25
+lda,9,Kerja & Pendidikan,kerja,0.03305212561221024,1
+lda,9,Kerja & Pendidikan,pekerjaan,0.016063353831436852,2
+lda,9,Kerja & Pendidikan,gaji,0.01277050237873353,3
+lda,9,Kerja & Pendidikan,perusahaan,0.012503112594723951,4
+lda,9,Kerja & Pendidikan,uang,0.007371508565585875,5
+lda,9,Kerja & Pendidikan,negara,0.006359618566695278,6
+lda,9,Kerja & Pendidikan,kuliah,0.00619444026506153,7
+lda,9,Kerja & Pendidikan,bayar,0.005953435936944572,8
+lda,9,Kerja & Pendidikan,belajar,0.005550291868042909,9
+lda,9,Kerja & Pendidikan,teman,0.0051202144072898595,10
+lda,9,Kerja & Pendidikan,kantor,0.004553790497327278,11
+lda,9,Kerja & Pendidikan,hidup,0.004462732355725491,12
+lda,9,Kerja & Pendidikan,pekerja,0.004300015327218791,13
+lda,9,Kerja & Pendidikan,masalah,0.004231399607122523,14
+lda,9,Kerja & Pendidikan,bisnis,0.00404791391529801,15
+lda,9,Kerja & Pendidikan,sekolah,0.004022296183771505,16
+lda,9,Kerja & Pendidikan,lulus,0.0038666319758063426,17
+lda,9,Kerja & Pendidikan,pendidikan,0.0038579964147256868,18
+lda,9,Kerja & Pendidikan,negeri,0.003821068595091379,19
+lda,9,Kerja & Pendidikan,bahasa,0.003743854672400791,20
+lda,9,Kerja & Pendidikan,pegawai,0.0037204770995038225,21
+lda,9,Kerja & Pendidikan,skill,0.003617245191664345,22
+lda,9,Kerja & Pendidikan,pengalaman,0.0035821320292155254,23
+lda,9,Kerja & Pendidikan,biaya,0.003529228725072331,24
+lda,9,Kerja & Pendidikan,kampus,0.0035185476746609936,25
+kmeans,0,Campuran (klaster raksasa),jakarta,0.009229152405390404,1
+kmeans,0,Campuran (klaster raksasa),negara,0.007394148109480547,2
+kmeans,0,Campuran (klaster raksasa),bali,0.0073156171411278784,3
+kmeans,0,Campuran (klaster raksasa),mobil,0.007092615849863649,4
+kmeans,0,Campuran (klaster raksasa),bahasa,0.006716859426619325,5
+kmeans,0,Campuran (klaster raksasa),beli,0.006116189554169985,6
+kmeans,0,Campuran (klaster raksasa),air,0.006032226507978038,7
+kmeans,0,Campuran (klaster raksasa),kota,0.00557895924009442,8
+kmeans,0,Campuran (klaster raksasa),pemerintah,0.0054949292404481865,9
+kmeans,0,Campuran (klaster raksasa),rumah,0.005424899746344756,10
+kmeans,0,Campuran (klaster raksasa),jalan,0.005261634126264947,11
+kmeans,0,Campuran (klaster raksasa),uang,0.005189925015970174,12
+kmeans,0,Campuran (klaster raksasa),berita,0.005169822025092606,13
+kmeans,0,Campuran (klaster raksasa),video,0.00513262206682929,14
+kmeans,0,Campuran (klaster raksasa),jawa,0.005124449009292947,15
+kmeans,0,Campuran (klaster raksasa),film,0.005087459651344036,16
+kmeans,0,Campuran (klaster raksasa),anak,0.004935593710982712,17
+kmeans,0,Campuran (klaster raksasa),makan,0.0048577477526591285,18
+kmeans,0,Campuran (klaster raksasa),makanan,0.004850594285739032,19
+kmeans,0,Campuran (klaster raksasa),kerja,0.004735363826206026,20
+kmeans,0,Campuran (klaster raksasa),polisi,0.004710835767179384,21
+kmeans,0,Campuran (klaster raksasa),perjalanan,0.004670030129129558,22
+kmeans,0,Campuran (klaster raksasa),motor,0.00464969996457962,23
+kmeans,0,Campuran (klaster raksasa),harga,0.004608344474722499,24
+kmeans,0,Campuran (klaster raksasa),online,0.004462095501509395,25
+kmeans,1,Kapal & Militer Laut (klaster kecil),kapal,0.2994011152041209,1
+kmeans,1,Kapal & Militer Laut (klaster kecil),kri,0.04793262178986328,2
+kmeans,1,Kapal & Militer Laut (klaster kecil),laut,0.045625125599606055,3
+kmeans,1,Kapal & Militer Laut (klaster kecil),tni,0.04322605021439865,4
+kmeans,1,Kapal & Militer Laut (klaster kecil),induk,0.037121739560534994,5
+kmeans,1,Kapal & Militer Laut (klaster kecil),pal,0.03580177228753437,6
+kmeans,1,Kapal & Militer Laut (klaster kecil),carrier,0.0345474775622813,7
+kmeans,1,Kapal & Militer Laut (klaster kecil),selam,0.03446603797687393,8
+kmeans,1,Kapal & Militer Laut (klaster kecil),al,0.03329597972981053,9
+kmeans,1,Kapal & Militer Laut (klaster kecil),pesawat,0.02687109006390784,10
+kmeans,1,Kapal & Militer Laut (klaster kecil),perang,0.026822400239117482,11
+kmeans,1,Kapal & Militer Laut (klaster kecil),pt,0.02649757644231777,12
+kmeans,1,Kapal & Militer Laut (klaster kecil),selat,0.0244736941155126,13
+kmeans,1,Kapal & Militer Laut (klaster kecil),navy,0.023311087091954674,14
+kmeans,1,Kapal & Militer Laut (klaster kecil),kapalnya,0.022551674469076112,15
+kmeans,1,Kapal & Militer Laut (klaster kecil),drone,0.022499907152006605,16
+kmeans,1,Kapal & Militer Laut (klaster kecil),garibaldi,0.022440345105791983,17
+kmeans,1,Kapal & Militer Laut (klaster kecil),ship,0.02163236831028118,18
+kmeans,1,Kapal & Militer Laut (klaster kecil),china,0.02002475551871551,19
+kmeans,1,Kapal & Militer Laut (klaster kecil),naval,0.01962646484372725,20
+kmeans,1,Kapal & Militer Laut (klaster kecil),frigate,0.019294469279790748,21
+kmeans,1,Kapal & Militer Laut (klaster kecil),destroyer,0.019289277855035074,22
+kmeans,1,Kapal & Militer Laut (klaster kecil),negara,0.019176023971622973,23
+kmeans,1,Kapal & Militer Laut (klaster kecil),militer,0.019042317234913633,24
+kmeans,1,Kapal & Militer Laut (klaster kecil),iran,0.018026097543201523,25
+kmeans,2,Kucing & Hewan (klaster kecil),kucing,0.4473837949856462,1
+kmeans,2,Kucing & Hewan (klaster kecil),kucingnya,0.08150550692582945,2
+kmeans,2,Kucing & Hewan (klaster kecil),cat,0.06801752425640863,3
+kmeans,2,Kucing & Hewan (klaster kecil),hewan,0.04594965989167266,4
+kmeans,2,Kucing & Hewan (klaster kecil),steril,0.03870982671486715,5
+kmeans,2,Kucing & Hewan (klaster kecil),liar,0.032257085969061426,6
+kmeans,2,Kucing & Hewan (klaster kecil),makan,0.0303142486247799,7
+kmeans,2,Kucing & Hewan (klaster kecil),anjing,0.029875254130522833,8
+kmeans,2,Kucing & Hewan (klaster kecil),rumah,0.028680072478149618,9
+kmeans,2,Kucing & Hewan (klaster kecil),cats,0.027276734512697014,10
+kmeans,2,Kucing & Hewan (klaster kecil),tikus,0.026748761991457818,11
+kmeans,2,Kucing & Hewan (klaster kecil),makanan,0.021724870123662643,12
+kmeans,2,Kucing & Hewan (klaster kecil),peliharaan,0.021027726364400312,13
+kmeans,2,Kucing & Hewan (klaster kecil),kitten,0.020546236595794524,14
+kmeans,2,Kucing & Hewan (klaster kecil),bobby,0.01971457258571037,15
+kmeans,2,Kucing & Hewan (klaster kecil),oyen,0.019461586847291684,16
+kmeans,2,Kucing & Hewan (klaster kecil),jantan,0.018848217501506552,17
+kmeans,2,Kucing & Hewan (klaster kecil),pelihara,0.018447042193830525,18
+kmeans,2,Kucing & Hewan (klaster kecil),vet,0.018336550832726374,19
+kmeans,2,Kucing & Hewan (klaster kecil),meong,0.017976424643130717,20
+kmeans,2,Kucing & Hewan (klaster kecil),betina,0.017575863816283448,21
+kmeans,2,Kucing & Hewan (klaster kecil),meng,0.016988348788033014,22
+kmeans,2,Kucing & Hewan (klaster kecil),kutu,0.016972336613025496,23
+kmeans,2,Kucing & Hewan (klaster kecil),anak,0.016500701966021502,24
+kmeans,2,Kucing & Hewan (klaster kecil),pet,0.015678356124021037,25
+kmeans,3,AI & Media Sosial,ai,0.25012154371450257,1
+kmeans,3,AI & Media Sosial,akun,0.027589893528472294,2
+kmeans,3,AI & Media Sosial,twitter,0.025108825761185515,3
+kmeans,3,AI & Media Sosial,slop,0.024798245021506696,4
+kmeans,3,AI & Media Sosial,data,0.022722382012748454,5
+kmeans,3,AI & Media Sosial,video,0.02011579412842184,6
+kmeans,3,AI & Media Sosial,gambar,0.020033481774022456,7
+kmeans,3,AI & Media Sosial,buzzer,0.019793390415654005,8
+kmeans,3,AI & Media Sosial,chatgpt,0.019341748805861363,9
+kmeans,3,AI & Media Sosial,konten,0.018132330462802573,10
+kmeans,3,AI & Media Sosial,tiktok,0.016526196164730122,11
+kmeans,3,AI & Media Sosial,israel,0.015964072142837245,12
+kmeans,3,AI & Media Sosial,generated,0.014584366068607909,13
+kmeans,3,AI & Media Sosial,media,0.014464849074209672,14
+kmeans,3,AI & Media Sosial,bahasa,0.01425391669285249,15
+kmeans,3,AI & Media Sosial,pemerintah,0.01388159310389447,16
+kmeans,3,AI & Media Sosial,prompt,0.013850620444366222,17
+kmeans,3,AI & Media Sosial,google,0.013089287268812276,18
+kmeans,3,AI & Media Sosial,gemini,0.013026717592953973,19
+kmeans,3,AI & Media Sosial,art,0.012886338343425997,20
+kmeans,3,AI & Media Sosial,foto,0.012823953820060935,21
+kmeans,3,AI & Media Sosial,llm,0.012752444737615203,22
+kmeans,3,AI & Media Sosial,berita,0.01259764992839234,23
+kmeans,3,AI & Media Sosial,pekerjaan,0.012330490898308503,24
+kmeans,3,AI & Media Sosial,youtube,0.012104284648470697,25
+kmeans,4,LGBT (klaster kecil),gay,0.24936536954702668,1
+kmeans,4,LGBT (klaster kecil),lgbt,0.15640375677717364,2
+kmeans,4,LGBT (klaster kecil),boti,0.058926696361010805,3
+kmeans,4,LGBT (klaster kecil),laki,0.05307732245895606,4
+kmeans,4,LGBT (klaster kecil),perempuan,0.04700340293726068,5
+kmeans,4,LGBT (klaster kecil),lgbtq,0.042287536607278034,6
+kmeans,4,LGBT (klaster kecil),femboy,0.03651413377938261,7
+kmeans,4,LGBT (klaster kecil),agama,0.03484052858162596,8
+kmeans,4,LGBT (klaster kecil),queer,0.03269796888955535,9
+kmeans,4,LGBT (klaster kecil),sex,0.029783435226534885,10
+kmeans,4,LGBT (klaster kecil),lesbian,0.0261006845338665,11
+kmeans,4,LGBT (klaster kecil),menikah,0.021916392455199763,12
+kmeans,4,LGBT (klaster kecil),teman,0.02071754441353254,13
+kmeans,4,LGBT (klaster kecil),teddy,0.020481214332033676,14
+kmeans,4,LGBT (klaster kecil),anak,0.020201195934850154,15
+kmeans,4,LGBT (klaster kecil),trans,0.020107187990276186,16
+kmeans,4,LGBT (klaster kecil),kaum,0.019520469835547376,17
+kmeans,4,LGBT (klaster kecil),jomok,0.019509987080308808,18
+kmeans,4,LGBT (klaster kecil),homo,0.019451221020081472,19
+kmeans,4,LGBT (klaster kecil),seksual,0.01944399123824286,20
+kmeans,4,LGBT (klaster kecil),pernikahan,0.018962429468650545,21
+kmeans,4,LGBT (klaster kecil),negara,0.018610467780454058,22
+kmeans,4,LGBT (klaster kecil),homophobic,0.018380993316694523,23
+kmeans,4,LGBT (klaster kecil),gender,0.01721536262258233,24
+kmeans,4,LGBT (klaster kecil),islam,0.01697483470579085,25
+kmeans,5,"Kerja, Keluarga & Kehidupan",kerja,0.046001030318520354,1
+kmeans,5,"Kerja, Keluarga & Kehidupan",anak,0.039407934510292786,2
+kmeans,5,"Kerja, Keluarga & Kehidupan",teman,0.03230570980275477,3
+kmeans,5,"Kerja, Keluarga & Kehidupan",pekerjaan,0.030074058324239424,4
+kmeans,5,"Kerja, Keluarga & Kehidupan",uang,0.027958882610655867,5
+kmeans,5,"Kerja, Keluarga & Kehidupan",gaji,0.027597381162490737,6
+kmeans,5,"Kerja, Keluarga & Kehidupan",sekolah,0.025911807159101415,7
+kmeans,5,"Kerja, Keluarga & Kehidupan",rumah,0.02553066115870456,8
+kmeans,5,"Kerja, Keluarga & Kehidupan",perempuan,0.02525147672827518,9
+kmeans,5,"Kerja, Keluarga & Kehidupan",hidup,0.024665691658952084,10
+kmeans,5,"Kerja, Keluarga & Kehidupan",keluarga,0.023892731139798347,11
+kmeans,5,"Kerja, Keluarga & Kehidupan",orangtua,0.023205689231304606,12
+kmeans,5,"Kerja, Keluarga & Kehidupan",menikah,0.022183979782030867,13
+kmeans,5,"Kerja, Keluarga & Kehidupan",perusahaan,0.02076502029140273,14
+kmeans,5,"Kerja, Keluarga & Kehidupan",kuliah,0.019930017032767155,15
+kmeans,5,"Kerja, Keluarga & Kehidupan",agama,0.0196064867139527,16
+kmeans,5,"Kerja, Keluarga & Kehidupan",makan,0.019565376193901342,17
+kmeans,5,"Kerja, Keluarga & Kehidupan",laki,0.018781178420082804,18
+kmeans,5,"Kerja, Keluarga & Kehidupan",negara,0.018332800591372714,19
+kmeans,5,"Kerja, Keluarga & Kehidupan",bayar,0.018220848356960043,20
+kmeans,5,"Kerja, Keluarga & Kehidupan",jalan,0.017429868579011437,21
+kmeans,5,"Kerja, Keluarga & Kehidupan",masalah,0.017069530388947297,22
+kmeans,5,"Kerja, Keluarga & Kehidupan",bahasa,0.016792155183054543,23
+kmeans,5,"Kerja, Keluarga & Kehidupan",beli,0.0166197938423839,24
+kmeans,5,"Kerja, Keluarga & Kehidupan",polisi,0.01602194821847675,25
+kmeans,6,Politik & Pemerintahan,prabowo,0.07438481034633035,1
+kmeans,6,Politik & Pemerintahan,jokowi,0.06222756575919413,2
+kmeans,6,Politik & Pemerintahan,mbg,0.05271539221152435,3
+kmeans,6,Politik & Pemerintahan,presiden,0.05126756343011619,4
+kmeans,6,Politik & Pemerintahan,negara,0.033247738237916484,5
+kmeans,6,Politik & Pemerintahan,pemerintah,0.03315669122321524,6
+kmeans,6,Politik & Pemerintahan,politik,0.03307393040315623,7
+kmeans,6,Politik & Pemerintahan,partai,0.03160805017873883,8
+kmeans,6,Politik & Pemerintahan,anies,0.02913747395332639,9
+kmeans,6,Politik & Pemerintahan,gibran,0.027695066069747278,10
+kmeans,6,Politik & Pemerintahan,rakyat,0.027326080131920588,11
+kmeans,6,Politik & Pemerintahan,pdip,0.02336241204141676,12
+kmeans,6,Politik & Pemerintahan,dewan,0.022509133010468634,13
+kmeans,6,Politik & Pemerintahan,demo,0.020593969890012196,14
+kmeans,6,Politik & Pemerintahan,program,0.020523851053258553,15
+kmeans,6,Politik & Pemerintahan,pemilu,0.020266165076350352,16
+kmeans,6,Politik & Pemerintahan,wowo,0.020122397607872107,17
+kmeans,6,Politik & Pemerintahan,menteri,0.018773342681643955,18
+kmeans,6,Politik & Pemerintahan,ekonomi,0.01861810475176734,19
+kmeans,6,Politik & Pemerintahan,korupsi,0.01809373794094106,20
+kmeans,6,Politik & Pemerintahan,tni,0.018076856321712412,21
+kmeans,6,Politik & Pemerintahan,ahok,0.017227580940077928,22
+kmeans,6,Politik & Pemerintahan,militer,0.01713292539649673,23
+kmeans,6,Politik & Pemerintahan,uang,0.016755981357895043,24
+kmeans,6,Politik & Pemerintahan,trump,0.01608287323544754,25
+kmeans,7,Belanja Online & Gadget,beli,0.05520753061376892,1
+kmeans,7,Belanja Online & Gadget,hp,0.03893990044455564,2
+kmeans,7,Belanja Online & Gadget,barang,0.03773798574772098,3
+kmeans,7,Belanja Online & Gadget,harga,0.03331360256943563,4
+kmeans,7,Belanja Online & Gadget,toko,0.03301186481208277,5
+kmeans,7,Belanja Online & Gadget,laptop,0.02917702449937681,6
+kmeans,7,Belanja Online & Gadget,game,0.02342698990401483,7
+kmeans,7,Belanja Online & Gadget,paket,0.02319040843105592,8
+kmeans,7,Belanja Online & Gadget,gb,0.022648295210881946,9
+kmeans,7,Belanja Online & Gadget,shopee,0.02179811285618361,10
+kmeans,7,Belanja Online & Gadget,pc,0.019848993685255757,11
+kmeans,7,Belanja Online & Gadget,app,0.019717916600330326,12
+kmeans,7,Belanja Online & Gadget,penjual,0.01962120137539284,13
+kmeans,7,Belanja Online & Gadget,bank,0.018850377084179904,14
+kmeans,7,Belanja Online & Gadget,iphone,0.017725490936288658,15
+kmeans,7,Belanja Online & Gadget,data,0.017648876067554314,16
+kmeans,7,Belanja Online & Gadget,murah,0.01716427892825267,17
+kmeans,7,Belanja Online & Gadget,kartu,0.017095059572875656,18
+kmeans,7,Belanja Online & Gadget,telkomsel,0.01695113145348548,19
+kmeans,7,Belanja Online & Gadget,bayar,0.016597447973542626,20
+kmeans,7,Belanja Online & Gadget,aplikasi,0.01655738398774178,21
+kmeans,7,Belanja Online & Gadget,vpn,0.016087796572267908,22
+kmeans,7,Belanja Online & Gadget,tokped,0.015951124500333643,23
+kmeans,7,Belanja Online & Gadget,jual,0.015645260249073548,24
+kmeans,7,Belanja Online & Gadget,online,0.014761906819268925,25
+kmeans,8,Musik (klaster kecil),lagu,0.2877668312290486,1
+kmeans,8,Musik (klaster kecil),lagunya,0.07028002349635563,2
+kmeans,8,Musik (klaster kecil),band,0.06493090009534003,3
+kmeans,8,Musik (klaster kecil),song,0.05448178773634007,4
+kmeans,8,Musik (klaster kecil),musik,0.044434031649615534,5
+kmeans,8,Musik (klaster kecil),music,0.040356921820155434,6
+kmeans,8,Musik (klaster kecil),album,0.03692751623233954,7
+kmeans,8,Musik (klaster kecil),pop,0.02937094899566601,8
+kmeans,8,Musik (klaster kecil),songs,0.026817678609304722,9
+kmeans,8,Musik (klaster kecil),dengerin,0.024868656232665858,10
+kmeans,8,Musik (klaster kecil),lirik,0.024123424908767278,11
+kmeans,8,Musik (klaster kecil),liriknya,0.02384976765273045,12
+kmeans,8,Musik (klaster kecil),nyanyi,0.02328790717536427,13
+kmeans,8,Musik (klaster kecil),radio,0.022321606801903728,14
+kmeans,8,Musik (klaster kecil),dangdut,0.02187690846544911,15
+kmeans,8,Musik (klaster kecil),rock,0.020667970885331604,16
+kmeans,8,Musik (klaster kecil),playlist,0.02017652223117303,17
+kmeans,8,Musik (klaster kecil),spotify,0.019843549255493552,18
+kmeans,8,Musik (klaster kecil),musisi,0.018976933112095685,19
+kmeans,8,Musik (klaster kecil),cinta,0.018696094115506327,20
+kmeans,8,Musik (klaster kecil),genre,0.01706040700087572,21
+kmeans,8,Musik (klaster kecil),royalti,0.016066281437352708,22
+kmeans,8,Musik (klaster kecil),dewa,0.014686329064371116,23
+kmeans,8,Musik (klaster kecil),penyanyi,0.014554224410175318,24
+kmeans,8,Musik (klaster kecil),metal,0.013121253220881141,25
+kmeans,9,Campuran Inggris (klaster mini),intelligence,0.450878214134519,1
+kmeans,9,Campuran Inggris (klaster mini),canadian,0.11941019523952863,2
+kmeans,9,Campuran Inggris (klaster mini),universities,0.10585494117478966,3
+kmeans,9,Campuran Inggris (klaster mini),artificial,0.10196096154997938,4
+kmeans,9,Campuran Inggris (klaster mini),phd,0.09579085864057742,5
+kmeans,9,Campuran Inggris (klaster mini),agency,0.06279281678696852,6
+kmeans,9,Campuran Inggris (klaster mini),bin,0.054324670435715636,7
+kmeans,9,Campuran Inggris (klaster mini),pager,0.048091580572926944,8
+kmeans,9,Campuran Inggris (klaster mini),bloomberg,0.04397925196748608,9
+kmeans,9,Campuran Inggris (klaster mini),connection,0.04003010602372803,10
+kmeans,9,Campuran Inggris (klaster mini),abri,0.038573680834527835,11
+kmeans,9,Campuran Inggris (klaster mini),iq,0.03658553388649458,12
+kmeans,9,Campuran Inggris (klaster mini),mock,0.031219544032626487,13
+kmeans,9,Campuran Inggris (klaster mini),tied,0.031105651454468343,14
+kmeans,9,Campuran Inggris (klaster mini),malaysians,0.030937082566677872,15
+kmeans,9,Campuran Inggris (klaster mini),presidents,0.029922623278293828,16
+kmeans,9,Campuran Inggris (klaster mini),documents,0.029892185450746695,17
+kmeans,9,Campuran Inggris (klaster mini),superiority,0.02972524769984667,18
+kmeans,9,Campuran Inggris (klaster mini),allegedly,0.028381358211896364,19
+kmeans,9,Campuran Inggris (klaster mini),factors,0.02797777340460375,20
+kmeans,9,Campuran Inggris (klaster mini),insult,0.027358117339376344,21
+kmeans,9,Campuran Inggris (klaster mini),china,0.025659129807901238,22
+kmeans,9,Campuran Inggris (klaster mini),breach,0.02494859253721395,23
+kmeans,9,Campuran Inggris (klaster mini),strategic,0.024531732476657415,24
+kmeans,9,Campuran Inggris (klaster mini),intelijen,0.02390294157373525,25

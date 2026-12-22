@@ -1,0 +1,331 @@
+topik_label,model,segmen,mae,rmse,smape,n_hari
+Semua Topik,holt_winters,semua,534.1326,664.0615,15.2753,90
+Semua Topik,seasonal_naive,semua,681.7222,844.3388,18.3782,90
+Semua Topik,rata28,semua,665.4198,876.0729,19.3978,90
+Semua Topik,holt_winters,normal,499.2162,613.6612,14.5715,86
+Semua Topik,seasonal_naive,normal,647.6163,799.8235,17.6374,86
+Semua Topik,rata28,normal,623.61,825.8057,18.5151,86
+Semua Topik,holt_winters,lonjakan,1284.8357,1351.1208,30.4074,4
+Semua Topik,seasonal_naive,lonjakan,1415.0,1512.1179,34.3043,4
+Semua Topik,rata28,lonjakan,1564.3304,1614.5587,38.3749,4
+Semua Topik,holt_winters,Senin,521.9566,632.0116,13.777,12
+Semua Topik,seasonal_naive,Senin,796.5,884.5474,21.0529,12
+Semua Topik,rata28,Senin,443.0179,606.5944,11.725,12
+Semua Topik,holt_winters,Selasa,459.2404,576.8614,12.0119,13
+Semua Topik,seasonal_naive,Selasa,687.3846,803.1583,17.6706,13
+Semua Topik,rata28,Selasa,465.7582,608.3054,12.234,13
+Semua Topik,holt_winters,Rabu,503.1995,650.0343,12.6334,13
+Semua Topik,seasonal_naive,Rabu,608.6154,710.5018,14.9805,13
+Semua Topik,rata28,Rabu,678.6099,779.2608,17.8161,13
+Semua Topik,holt_winters,Kamis,558.3891,701.5129,14.964,13
+Semua Topik,seasonal_naive,Kamis,810.5385,1019.9518,21.7084,13
+Semua Topik,rata28,Kamis,542.2747,690.431,14.5628,13
+Semua Topik,holt_winters,Jumat,556.0373,741.4211,14.2933,13
+Semua Topik,seasonal_naive,Jumat,691.7692,955.8719,17.4537,13
+Semua Topik,rata28,Jumat,493.8626,756.4323,12.8699,13
+Semua Topik,holt_winters,Sabtu,568.1316,667.2747,14.0375,13
+Semua Topik,seasonal_naive,Sabtu,801.0769,861.6356,19.5464,13
+Semua Topik,rata28,Sabtu,642.1923,784.6604,16.4091,13
+Semua Topik,holt_winters,Minggu,571.0374,664.692,25.0948,13
+Semua Topik,seasonal_naive,Minggu,385.0,605.8011,16.4404,13
+Semua Topik,rata28,Minggu,1375.1154,1527.0807,49.5772,13
+"Agama, Sejarah & Geopolitik",holt_winters,semua,207.3678,249.4998,56.7811,90
+"Agama, Sejarah & Geopolitik",seasonal_naive,semua,283.0778,349.989,73.4949,90
+"Agama, Sejarah & Geopolitik",rata28,semua,198.6909,238.162,54.8569,90
+"Agama, Sejarah & Geopolitik",holt_winters,normal,193.5382,229.5882,55.6656,86
+"Agama, Sejarah & Geopolitik",seasonal_naive,normal,264.7442,324.5649,71.0354,86
+"Agama, Sejarah & Geopolitik",rata28,normal,185.4564,218.7953,53.8825,86
+"Agama, Sejarah & Geopolitik",holt_winters,lonjakan,504.7036,517.0558,80.7641,4
+"Agama, Sejarah & Geopolitik",seasonal_naive,lonjakan,677.25,700.8682,126.3744,4
+"Agama, Sejarah & Geopolitik",rata28,lonjakan,483.2321,496.9812,75.8057,4
+"Agama, Sejarah & Geopolitik",holt_winters,Senin,259.1538,317.4171,71.2909,12
+"Agama, Sejarah & Geopolitik",seasonal_naive,Senin,393.4167,462.4461,101.5815,12
+"Agama, Sejarah & Geopolitik",rata28,Senin,244.4018,302.8785,68.9118,12
+"Agama, Sejarah & Geopolitik",holt_winters,Selasa,128.1121,174.0407,31.7106,13
+"Agama, Sejarah & Geopolitik",seasonal_naive,Selasa,168.8462,213.8175,44.3664,13
+"Agama, Sejarah & Geopolitik",rata28,Selasa,110.3407,154.271,28.3893,13
+"Agama, Sejarah & Geopolitik",holt_winters,Rabu,207.4208,244.7035,45.209,13
+"Agama, Sejarah & Geopolitik",seasonal_naive,Rabu,261.3846,314.801,57.3038,13
+"Agama, Sejarah & Geopolitik",rata28,Rabu,191.5714,224.4044,41.9249,13
+"Agama, Sejarah & Geopolitik",holt_winters,Kamis,251.1572,282.0558,73.289,13
+"Agama, Sejarah & Geopolitik",seasonal_naive,Kamis,396.0769,429.8348,111.7777,13
+"Agama, Sejarah & Geopolitik",rata28,Kamis,246.9945,272.3606,71.7492,13
+"Agama, Sejarah & Geopolitik",holt_winters,Jumat,231.471,260.2006,64.5731,13
+"Agama, Sejarah & Geopolitik",seasonal_naive,Jumat,250.3846,361.705,56.6541,13
+"Agama, Sejarah & Geopolitik",rata28,Jumat,216.467,245.4311,61.7839,13
+"Agama, Sejarah & Geopolitik",holt_winters,Sabtu,159.8243,181.657,44.5653,13
+"Agama, Sejarah & Geopolitik",seasonal_naive,Sabtu,216.0,251.7758,59.5353,13
+"Agama, Sejarah & Geopolitik",rata28,Sabtu,155.2363,177.3307,43.1703,13
+"Agama, Sejarah & Geopolitik",holt_winters,Minggu,218.419,259.8653,67.9455,13
+"Agama, Sejarah & Geopolitik",seasonal_naive,Minggu,303.9231,356.1187,85.4061,13
+"Agama, Sejarah & Geopolitik",rata28,Minggu,229.3407,260.7416,69.1501,13
+"Belanja, Gadget & Hiburan",holt_winters,semua,217.7821,359.8983,97.0364,90
+"Belanja, Gadget & Hiburan",seasonal_naive,semua,264.3,476.6244,108.4847,90
+"Belanja, Gadget & Hiburan",rata28,semua,211.9964,349.4832,91.7266,90
+"Belanja, Gadget & Hiburan",holt_winters,normal,152.6275,189.6546,93.7785,84
+"Belanja, Gadget & Hiburan",seasonal_naive,normal,209.369,376.6719,106.9108,84
+"Belanja, Gadget & Hiburan",rata28,normal,147.2623,177.4366,88.3039,84
+"Belanja, Gadget & Hiburan",holt_winters,lonjakan,1129.9476,1199.7239,142.6464,6
+"Belanja, Gadget & Hiburan",seasonal_naive,lonjakan,1033.3333,1192.1485,130.5197,6
+"Belanja, Gadget & Hiburan",rata28,lonjakan,1118.2738,1179.536,139.6438,6
+"Belanja, Gadget & Hiburan",holt_winters,Senin,223.1262,333.3047,82.4894,12
+"Belanja, Gadget & Hiburan",seasonal_naive,Senin,333.0833,454.7158,112.1554,12
+"Belanja, Gadget & Hiburan",rata28,Senin,189.7351,302.4476,73.2143,12
+"Belanja, Gadget & Hiburan",holt_winters,Selasa,264.9718,505.3549,81.2414,13
+"Belanja, Gadget & Hiburan",seasonal_naive,Selasa,407.2308,697.4267,112.2904,13
+"Belanja, Gadget & Hiburan",rata28,Selasa,257.7418,475.1616,83.1108,13
+"Belanja, Gadget & Hiburan",holt_winters,Rabu,210.5301,255.8839,96.3682,13
+"Belanja, Gadget & Hiburan",seasonal_naive,Rabu,124.7692,225.5895,77.0474,13
+"Belanja, Gadget & Hiburan",rata28,Rabu,188.9066,246.2579,90.2432,13
+"Belanja, Gadget & Hiburan",holt_winters,Kamis,300.1383,436.2542,81.5544,13
+"Belanja, Gadget & Hiburan",seasonal_naive,Kamis,383.6923,569.3489,92.4188,13
+"Belanja, Gadget & Hiburan",rata28,Kamis,257.5769,432.3194,68.8257,13
+"Belanja, Gadget & Hiburan",holt_winters,Jumat,99.5721,130.5484,105.9267,13
+"Belanja, Gadget & Hiburan",seasonal_naive,Jumat,56.7692,80.3875,111.4309,13
+"Belanja, Gadget & Hiburan",rata28,Jumat,191.7637,207.466,135.8554,13
+"Belanja, Gadget & Hiburan",holt_winters,Sabtu,298.5249,491.0606,107.7099,13
+"Belanja, Gadget & Hiburan",seasonal_naive,Sabtu,369.6923,682.1117,135.6245,13
+"Belanja, Gadget & Hiburan",rata28,Sabtu,255.7912,469.4883,103.6339,13
+"Belanja, Gadget & Hiburan",holt_winters,Minggu,128.0227,157.5314,122.8457,13
+"Belanja, Gadget & Hiburan",seasonal_naive,Minggu,180.1538,220.6093,118.7077,13
+"Belanja, Gadget & Hiburan",rata28,Minggu,140.7473,156.0551,85.779,13
+"Digital, Perbankan & Media Sosial",holt_winters,semua,148.1249,216.4471,71.084,90
+"Digital, Perbankan & Media Sosial",seasonal_naive,semua,187.4556,276.8943,83.2732,90
+"Digital, Perbankan & Media Sosial",rata28,semua,144.0829,212.8174,69.8478,90
+"Digital, Perbankan & Media Sosial",holt_winters,normal,119.5341,139.0241,68.672,85
+"Digital, Perbankan & Media Sosial",seasonal_naive,normal,159.3647,214.6819,80.8561,85
+"Digital, Perbankan & Media Sosial",rata28,normal,115.0134,131.9378,67.3064,85
+"Digital, Perbankan & Media Sosial",holt_winters,lonjakan,634.1688,717.4381,112.0882,5
+"Digital, Perbankan & Media Sosial",seasonal_naive,lonjakan,665.0,772.377,124.3635,5
+"Digital, Perbankan & Media Sosial",rata28,lonjakan,638.2643,720.6343,113.0512,5
+"Digital, Perbankan & Media Sosial",holt_winters,Senin,174.4187,260.2698,63.3362,12
+"Digital, Perbankan & Media Sosial",seasonal_naive,Senin,265.0833,390.2462,79.2103,12
+"Digital, Perbankan & Media Sosial",rata28,Senin,163.9375,256.19,59.9138,12
+"Digital, Perbankan & Media Sosial",holt_winters,Selasa,134.3823,145.2722,82.1896,13
+"Digital, Perbankan & Media Sosial",seasonal_naive,Selasa,157.6923,203.5334,83.5203,13
+"Digital, Perbankan & Media Sosial",rata28,Selasa,124.3736,134.0828,79.0784,13
+"Digital, Perbankan & Media Sosial",holt_winters,Rabu,150.0094,167.8289,86.8309,13
+"Digital, Perbankan & Media Sosial",seasonal_naive,Rabu,179.2308,229.0153,102.7471,13
+"Digital, Perbankan & Media Sosial",rata28,Rabu,131.8407,147.003,82.5515,13
+"Digital, Perbankan & Media Sosial",holt_winters,Kamis,232.5137,390.4205,71.4568,13
+"Digital, Perbankan & Media Sosial",seasonal_naive,Kamis,242.6923,422.5145,79.6311,13
+"Digital, Perbankan & Media Sosial",rata28,Kamis,223.0879,387.9404,69.1383,13
+"Digital, Perbankan & Media Sosial",holt_winters,Jumat,108.2513,125.2259,53.4887,13
+"Digital, Perbankan & Media Sosial",seasonal_naive,Jumat,132.1538,153.5102,63.3893,13
+"Digital, Perbankan & Media Sosial",rata28,Jumat,108.6593,127.4906,53.2844,13
+"Digital, Perbankan & Media Sosial",holt_winters,Sabtu,116.7876,159.7911,56.3863,13
+"Digital, Perbankan & Media Sosial",seasonal_naive,Sabtu,210.5385,256.9749,95.3738,13
+"Digital, Perbankan & Media Sosial",rata28,Sabtu,118.4835,152.2202,56.6935,13
+"Digital, Perbankan & Media Sosial",holt_winters,Minggu,122.5339,137.4722,83.3033,13
+"Digital, Perbankan & Media Sosial",seasonal_naive,Minggu,130.7692,168.0005,78.728,13
+"Digital, Perbankan & Media Sosial",rata28,Minggu,139.7253,153.1653,87.5103,13
+"Hukum, Kriminal & Lalu Lintas",holt_winters,semua,138.4999,182.4326,55.6887,90
+"Hukum, Kriminal & Lalu Lintas",seasonal_naive,semua,177.2667,225.7289,74.3184,90
+"Hukum, Kriminal & Lalu Lintas",rata28,semua,139.6083,179.5815,55.9646,90
+"Hukum, Kriminal & Lalu Lintas",holt_winters,normal,120.3297,150.2403,53.4995,85
+"Hukum, Kriminal & Lalu Lintas",seasonal_naive,normal,166.5059,210.431,74.3785,85
+"Hukum, Kriminal & Lalu Lintas",rata28,normal,121.7824,147.6104,53.8889,85
+"Hukum, Kriminal & Lalu Lintas",holt_winters,lonjakan,447.3934,464.0513,92.906,5
+"Hukum, Kriminal & Lalu Lintas",seasonal_naive,lonjakan,360.2,405.4422,73.2974,5
+"Hukum, Kriminal & Lalu Lintas",rata28,lonjakan,442.65,458.3467,91.2526,5
+"Hukum, Kriminal & Lalu Lintas",holt_winters,Senin,138.9595,169.3898,60.1382,12
+"Hukum, Kriminal & Lalu Lintas",seasonal_naive,Senin,148.4167,185.9034,67.9497,12
+"Hukum, Kriminal & Lalu Lintas",rata28,Senin,138.3185,159.611,59.9718,12
+"Hukum, Kriminal & Lalu Lintas",holt_winters,Selasa,145.2592,170.3748,69.3827,13
+"Hukum, Kriminal & Lalu Lintas",seasonal_naive,Selasa,220.0769,246.2108,109.7213,13
+"Hukum, Kriminal & Lalu Lintas",rata28,Selasa,139.6648,157.731,67.7988,13
+"Hukum, Kriminal & Lalu Lintas",holt_winters,Rabu,166.9263,212.6626,58.0881,13
+"Hukum, Kriminal & Lalu Lintas",seasonal_naive,Rabu,213.1538,282.3502,70.264,13
+"Hukum, Kriminal & Lalu Lintas",rata28,Rabu,176.3297,220.1196,60.7147,13
+"Hukum, Kriminal & Lalu Lintas",holt_winters,Kamis,148.3083,182.1388,62.9563,13
+"Hukum, Kriminal & Lalu Lintas",seasonal_naive,Kamis,181.6923,231.6961,81.5942,13
+"Hukum, Kriminal & Lalu Lintas",rata28,Kamis,145.7912,181.4914,61.8813,13
+"Hukum, Kriminal & Lalu Lintas",holt_winters,Jumat,137.7229,174.373,43.9394,13
+"Hukum, Kriminal & Lalu Lintas",seasonal_naive,Jumat,197.3077,237.0691,61.382,13
+"Hukum, Kriminal & Lalu Lintas",rata28,Jumat,138.1319,177.9325,44.2443,13
+"Hukum, Kriminal & Lalu Lintas",holt_winters,Sabtu,138.8463,218.7742,44.9035,13
+"Hukum, Kriminal & Lalu Lintas",seasonal_naive,Sabtu,159.6923,219.594,54.4102,13
+"Hukum, Kriminal & Lalu Lintas",rata28,Sabtu,118.4451,205.3658,36.684,13
+"Hukum, Kriminal & Lalu Lintas",holt_winters,Minggu,93.512,135.019,50.7551,13
+"Hukum, Kriminal & Lalu Lintas",seasonal_naive,Minggu,118.3077,149.6858,74.4175,13
+"Hukum, Kriminal & Lalu Lintas",rata28,Minggu,120.478,140.1575,60.7659,13
+Keluarga & Relasi,holt_winters,semua,487.5242,618.6682,64.4858,90
+Keluarga & Relasi,seasonal_naive,semua,586.6556,776.9522,83.9823,90
+Keluarga & Relasi,rata28,semua,607.602,711.7217,76.6081,90
+Keluarga & Relasi,holt_winters,normal,456.9883,584.2059,63.6518,85
+Keluarga & Relasi,seasonal_naive,normal,579.6118,776.7044,85.7055,85
+Keluarga & Relasi,rata28,normal,572.3689,665.603,75.1938,85
+Keluarga & Relasi,holt_winters,lonjakan,1006.6347,1042.8157,78.6634,5
+Keluarga & Relasi,seasonal_naive,lonjakan,706.4,781.153,54.6892,5
+Keluarga & Relasi,rata28,lonjakan,1206.5643,1259.5217,100.6519,5
+Keluarga & Relasi,holt_winters,Senin,488.9384,611.2196,61.3791,12
+Keluarga & Relasi,seasonal_naive,Senin,695.6667,825.816,97.4547,12
+Keluarga & Relasi,rata28,Senin,524.7411,621.3391,66.9417,12
+Keluarga & Relasi,holt_winters,Selasa,411.0918,573.0867,46.8902,13
+Keluarga & Relasi,seasonal_naive,Selasa,638.5385,803.1763,73.8038,13
+Keluarga & Relasi,rata28,Selasa,502.6538,569.5833,60.0653,13
+Keluarga & Relasi,holt_winters,Rabu,583.693,713.5493,68.1769,13
+Keluarga & Relasi,seasonal_naive,Rabu,686.5385,831.7104,94.6387,13
+Keluarga & Relasi,rata28,Rabu,641.7527,741.9806,75.8418,13
+Keluarga & Relasi,holt_winters,Kamis,394.0024,495.6494,51.5129,13
+Keluarga & Relasi,seasonal_naive,Kamis,524.2308,698.4152,75.8987,13
+Keluarga & Relasi,rata28,Kamis,396.5055,470.0923,51.803,13
+Keluarga & Relasi,holt_winters,Jumat,355.0879,482.1162,40.8614,13
+Keluarga & Relasi,seasonal_naive,Jumat,533.6923,735.0235,57.9045,13
+Keluarga & Relasi,rata28,Jumat,455.4176,536.4443,53.5698,13
+Keluarga & Relasi,holt_winters,Sabtu,758.1804,871.1761,62.6874,13
+Keluarga & Relasi,seasonal_naive,Sabtu,843.0769,1065.683,70.1804,13
+Keluarga & Relasi,rata28,Sabtu,1021.8187,1098.0281,86.3861,13
+Keluarga & Relasi,holt_winters,Minggu,421.7842,479.922,119.6539,13
+Keluarga & Relasi,seasonal_naive,Minggu,193.2308,221.5335,119.0319,13
+Keluarga & Relasi,rata28,Minggu,703.9505,749.0788,140.9054,13
+Kerja & Pendidikan,holt_winters,semua,76.9112,99.5568,86.8151,90
+Kerja & Pendidikan,seasonal_naive,semua,88.2222,120.7755,102.4136,90
+Kerja & Pendidikan,rata28,semua,75.0143,97.2284,86.0492,90
+Kerja & Pendidikan,holt_winters,normal,62.3791,73.7568,84.4677,82
+Kerja & Pendidikan,seasonal_naive,normal,76.5244,107.2801,102.0023,82
+Kerja & Pendidikan,rata28,normal,60.1071,70.2599,83.5717,82
+Kerja & Pendidikan,holt_winters,lonjakan,225.8646,236.1026,110.8768,8
+Kerja & Pendidikan,seasonal_naive,lonjakan,208.125,214.7868,106.6302,8
+Kerja & Pendidikan,rata28,lonjakan,227.8125,236.1178,111.4441,8
+Kerja & Pendidikan,holt_winters,Senin,88.1058,126.6271,73.3671,12
+Kerja & Pendidikan,seasonal_naive,Senin,115.1667,150.9498,87.8595,12
+Kerja & Pendidikan,rata28,Senin,83.8095,125.5929,66.597,12
+Kerja & Pendidikan,holt_winters,Selasa,83.4081,92.303,123.3497,13
+Kerja & Pendidikan,seasonal_naive,Selasa,87.0769,122.7794,149.9963,13
+Kerja & Pendidikan,rata28,Selasa,86.717,94.5527,126.2179,13
+Kerja & Pendidikan,holt_winters,Rabu,79.7353,87.6885,95.9457,13
+Kerja & Pendidikan,seasonal_naive,Rabu,75.6923,100.0884,112.8598,13
+Kerja & Pendidikan,rata28,Rabu,66.3269,78.3073,90.5987,13
+Kerja & Pendidikan,holt_winters,Kamis,95.4907,103.3083,97.843,13
+Kerja & Pendidikan,seasonal_naive,Kamis,96.7692,119.7369,116.1292,13
+Kerja & Pendidikan,rata28,Kamis,91.6566,105.1449,98.6263,13
+Kerja & Pendidikan,holt_winters,Jumat,95.9803,131.1252,92.9603,13
+Kerja & Pendidikan,seasonal_naive,Jumat,113.0,158.8935,89.3686,13
+Kerja & Pendidikan,rata28,Jumat,87.5632,124.5546,87.6853,13
+Kerja & Pendidikan,holt_winters,Sabtu,51.5695,71.8093,77.6762,13
+Kerja & Pendidikan,seasonal_naive,Sabtu,71.9231,96.8143,95.4634,13
+Kerja & Pendidikan,rata28,Sabtu,64.2115,76.6941,82.051,13
+Kerja & Pendidikan,holt_winters,Minggu,44.9497,67.7156,45.5296,13
+Kerja & Pendidikan,seasonal_naive,Minggu,60.0,76.8275,64.099,13
+Kerja & Pendidikan,rata28,Minggu,45.4918,57.9876,49.0721,13
+Kesehatan & Rumah Tangga,holt_winters,semua,266.0815,388.245,101.673,90
+Kesehatan & Rumah Tangga,seasonal_naive,semua,336.4778,564.0072,112.8779,90
+Kesehatan & Rumah Tangga,rata28,semua,261.0944,391.0403,101.7478,90
+Kesehatan & Rumah Tangga,holt_winters,normal,195.9863,240.4465,99.08,83
+Kesehatan & Rumah Tangga,seasonal_naive,normal,256.8554,450.1874,107.8462,83
+Kesehatan & Rumah Tangga,rata28,normal,186.5701,224.4046,98.514,83
+Kesehatan & Rumah Tangga,holt_winters,lonjakan,1097.2114,1119.1496,132.4182,7
+Kesehatan & Rumah Tangga,seasonal_naive,lonjakan,1280.5714,1298.7836,172.5396,7
+Kesehatan & Rumah Tangga,rata28,lonjakan,1144.7398,1170.01,140.0909,7
+Kesehatan & Rumah Tangga,holt_winters,Senin,218.1751,377.1756,88.5927,12
+Kesehatan & Rumah Tangga,seasonal_naive,Senin,346.0,559.4244,121.2474,12
+Kesehatan & Rumah Tangga,rata28,Senin,224.4524,388.0489,83.2738,12
+Kesehatan & Rumah Tangga,holt_winters,Selasa,236.0591,324.4317,103.0303,13
+Kesehatan & Rumah Tangga,seasonal_naive,Selasa,284.8462,435.28,114.3845,13
+Kesehatan & Rumah Tangga,rata28,Selasa,230.4588,309.4673,102.0924,13
+Kesehatan & Rumah Tangga,holt_winters,Rabu,393.0581,591.492,96.5111,13
+Kesehatan & Rumah Tangga,seasonal_naive,Rabu,582.0,889.81,112.693,13
+Kesehatan & Rumah Tangga,rata28,Rabu,354.3544,604.8404,87.4293,13
+Kesehatan & Rumah Tangga,holt_winters,Kamis,213.9569,301.9566,98.1327,13
+Kesehatan & Rumah Tangga,seasonal_naive,Kamis,262.3846,447.0293,93.0634,13
+Kesehatan & Rumah Tangga,rata28,Kamis,233.4038,297.1313,107.8124,13
+Kesehatan & Rumah Tangga,holt_winters,Jumat,406.1449,480.1032,126.7412,13
+Kesehatan & Rumah Tangga,seasonal_naive,Jumat,541.0769,711.5139,148.0744,13
+Kesehatan & Rumah Tangga,rata28,Jumat,381.9698,488.7047,124.4714,13
+Kesehatan & Rumah Tangga,holt_winters,Sabtu,296.3369,346.2415,115.1362,13
+Kesehatan & Rumah Tangga,seasonal_naive,Sabtu,211.0769,434.5487,87.4217,13
+Kesehatan & Rumah Tangga,rata28,Sabtu,227.3874,308.744,101.3186,13
+Kesehatan & Rumah Tangga,holt_winters,Minggu,95.1547,124.6889,82.5604,13
+Kesehatan & Rumah Tangga,seasonal_naive,Minggu,128.6923,192.9426,113.9049,13
+Kesehatan & Rumah Tangga,rata28,Minggu,172.8159,188.6331,104.4154,13
+"Kota, Transportasi & Infrastruktur",holt_winters,semua,57.9276,84.8316,58.6132,90
+"Kota, Transportasi & Infrastruktur",seasonal_naive,semua,77.3556,113.5956,76.2915,90
+"Kota, Transportasi & Infrastruktur",rata28,semua,55.4222,82.2529,56.6789,90
+"Kota, Transportasi & Infrastruktur",holt_winters,normal,48.9714,57.7013,56.5186,87
+"Kota, Transportasi & Infrastruktur",seasonal_naive,normal,69.1839,97.7255,74.7035,87
+"Kota, Transportasi & Infrastruktur",rata28,normal,46.5833,55.4572,54.6252,87
+"Kota, Transportasi & Infrastruktur",holt_winters,lonjakan,317.6595,345.4534,119.3566,3
+"Kota, Transportasi & Infrastruktur",seasonal_naive,lonjakan,314.3333,331.9051,122.3432,3
+"Kota, Transportasi & Infrastruktur",rata28,lonjakan,311.75,337.3078,116.2351,3
+"Kota, Transportasi & Infrastruktur",holt_winters,Senin,46.0345,50.921,48.6665,12
+"Kota, Transportasi & Infrastruktur",seasonal_naive,Senin,53.8333,62.8742,57.8124,12
+"Kota, Transportasi & Infrastruktur",rata28,Senin,40.7976,48.2591,45.0755,12
+"Kota, Transportasi & Infrastruktur",holt_winters,Selasa,70.6099,102.2829,51.9165,13
+"Kota, Transportasi & Infrastruktur",seasonal_naive,Selasa,117.1538,156.1821,77.7686,13
+"Kota, Transportasi & Infrastruktur",rata28,Selasa,65.0824,97.5649,48.5339,13
+"Kota, Transportasi & Infrastruktur",holt_winters,Rabu,49.047,54.9835,60.5671,13
+"Kota, Transportasi & Infrastruktur",seasonal_naive,Rabu,73.1538,83.6683,81.3244,13
+"Kota, Transportasi & Infrastruktur",rata28,Rabu,54.7308,60.838,63.4992,13
+"Kota, Transportasi & Infrastruktur",holt_winters,Kamis,57.5217,66.8939,74.7042,13
+"Kota, Transportasi & Infrastruktur",seasonal_naive,Kamis,61.6154,77.6001,93.7071,13
+"Kota, Transportasi & Infrastruktur",rata28,Kamis,55.2418,62.1024,74.5069,13
+"Kota, Transportasi & Infrastruktur",holt_winters,Jumat,50.8467,60.0226,53.4436,13
+"Kota, Transportasi & Infrastruktur",seasonal_naive,Jumat,72.1538,82.9782,78.4233,13
+"Kota, Transportasi & Infrastruktur",rata28,Jumat,47.5824,57.4336,50.6226,13
+"Kota, Transportasi & Infrastruktur",holt_winters,Sabtu,44.8922,53.7382,50.8448,13
+"Kota, Transportasi & Infrastruktur",seasonal_naive,Sabtu,56.6154,67.4411,63.1251,13
+"Kota, Transportasi & Infrastruktur",rata28,Sabtu,41.9451,55.0855,46.5815,13
+"Kota, Transportasi & Infrastruktur",holt_winters,Minggu,85.6266,151.583,69.3846,13
+"Kota, Transportasi & Infrastruktur",seasonal_naive,Minggu,105.1538,191.9305,80.458,13
+"Kota, Transportasi & Infrastruktur",rata28,Minggu,81.4505,145.872,67.0399,13
+Makanan & Minuman,holt_winters,semua,65.4124,84.3212,76.6075,90
+Makanan & Minuman,seasonal_naive,semua,84.4,107.016,96.7209,90
+Makanan & Minuman,rata28,semua,64.9869,81.8277,75.9929,90
+Makanan & Minuman,holt_winters,normal,56.7964,68.3371,74.7228,85
+Makanan & Minuman,seasonal_naive,normal,77.9294,98.6365,95.9425,85
+Makanan & Minuman,rata28,normal,56.9088,66.8405,74.6239,85
+Makanan & Minuman,holt_winters,lonjakan,211.8847,220.4356,108.6468,5
+Makanan & Minuman,seasonal_naive,lonjakan,194.4,201.8613,109.9537,5
+Makanan & Minuman,rata28,lonjakan,202.3143,211.1251,99.2669,5
+Makanan & Minuman,holt_winters,Senin,55.2623,72.945,73.1502,12
+Makanan & Minuman,seasonal_naive,Senin,81.0833,101.5008,86.2276,12
+Makanan & Minuman,rata28,Senin,51.5744,67.4986,65.5248,12
+Makanan & Minuman,holt_winters,Selasa,57.3021,66.3845,71.0458,13
+Makanan & Minuman,seasonal_naive,Selasa,72.8462,90.7266,92.4314,13
+Makanan & Minuman,rata28,Selasa,58.6538,67.2599,71.9027,13
+Makanan & Minuman,holt_winters,Rabu,64.3684,75.0754,68.1704,13
+Makanan & Minuman,seasonal_naive,Rabu,74.0769,86.5941,91.1488,13
+Makanan & Minuman,rata28,Rabu,61.7747,70.7715,70.6734,13
+Makanan & Minuman,holt_winters,Kamis,70.9091,89.532,88.6397,13
+Makanan & Minuman,seasonal_naive,Kamis,116.3846,139.9448,108.8674,13
+Makanan & Minuman,rata28,Kamis,70.9341,87.2274,88.5152,13
+Makanan & Minuman,holt_winters,Jumat,73.5543,90.2879,76.9182,13
+Makanan & Minuman,seasonal_naive,Jumat,66.2308,86.5683,80.7676,13
+Makanan & Minuman,rata28,Jumat,75.6374,86.9044,81.7428,13
+Makanan & Minuman,holt_winters,Sabtu,58.5683,64.3398,78.822,13
+Makanan & Minuman,seasonal_naive,Sabtu,66.2308,81.8803,91.1139,13
+Makanan & Minuman,rata28,Sabtu,60.0549,64.907,78.3644,13
+Makanan & Minuman,holt_winters,Minggu,77.1414,118.1571,79.2401,13
+Makanan & Minuman,seasonal_naive,Minggu,113.6923,142.349,125.6825,13
+Makanan & Minuman,rata28,Minggu,75.2473,115.0799,74.422,13
+"Politik, Ekonomi & Kebijakan",holt_winters,semua,450.978,620.544,44.5794,90
+"Politik, Ekonomi & Kebijakan",seasonal_naive,semua,600.2889,788.3337,58.9273,90
+"Politik, Ekonomi & Kebijakan",rata28,semua,449.1865,613.4462,44.4533,90
+"Politik, Ekonomi & Kebijakan",holt_winters,normal,370.9354,480.495,40.785,83
+"Politik, Ekonomi & Kebijakan",seasonal_naive,normal,559.4699,725.6965,57.7687,83
+"Politik, Ekonomi & Kebijakan",rata28,normal,367.6381,465.1245,40.5726,83
+"Politik, Ekonomi & Kebijakan",holt_winters,lonjakan,1400.0542,1487.7633,89.5694,7
+"Politik, Ekonomi & Kebijakan",seasonal_naive,lonjakan,1084.2857,1321.3394,72.665,7
+"Politik, Ekonomi & Kebijakan",rata28,lonjakan,1416.1173,1507.7029,90.4672,7
+"Politik, Ekonomi & Kebijakan",holt_winters,Senin,362.7631,472.1352,37.0039,12
+"Politik, Ekonomi & Kebijakan",seasonal_naive,Senin,525.4167,643.3748,50.3104,12
+"Politik, Ekonomi & Kebijakan",rata28,Senin,366.7798,482.4271,36.1804,12
+"Politik, Ekonomi & Kebijakan",holt_winters,Selasa,516.2786,728.0664,40.8529,13
+"Politik, Ekonomi & Kebijakan",seasonal_naive,Selasa,623.3846,822.6273,50.1791,13
+"Politik, Ekonomi & Kebijakan",rata28,Selasa,449.967,650.1182,36.1451,13
+"Politik, Ekonomi & Kebijakan",holt_winters,Rabu,544.7501,680.7164,47.9046,13
+"Politik, Ekonomi & Kebijakan",seasonal_naive,Rabu,567.3846,780.393,49.014,13
+"Politik, Ekonomi & Kebijakan",rata28,Rabu,505.6154,671.6757,44.7021,13
+"Politik, Ekonomi & Kebijakan",holt_winters,Kamis,483.1316,649.0456,46.0777,13
+"Politik, Ekonomi & Kebijakan",seasonal_naive,Kamis,619.6154,806.6751,57.7796,13
+"Politik, Ekonomi & Kebijakan",rata28,Kamis,472.7692,616.0754,45.651,13
+"Politik, Ekonomi & Kebijakan",holt_winters,Jumat,423.887,699.5486,38.904,13
+"Politik, Ekonomi & Kebijakan",seasonal_naive,Jumat,596.0769,898.9775,53.9601,13
+"Politik, Ekonomi & Kebijakan",rata28,Jumat,423.0604,712.1672,38.9631,13
+"Politik, Ekonomi & Kebijakan",holt_winters,Sabtu,441.5225,530.5207,51.5462,13
+"Politik, Ekonomi & Kebijakan",seasonal_naive,Sabtu,713.6154,800.1404,80.7105,13
+"Politik, Ekonomi & Kebijakan",rata28,Sabtu,427.4725,518.6831,50.168,13
+"Politik, Ekonomi & Kebijakan",holt_winters,Minggu,377.7271,524.0246,49.1834,13
+"Politik, Ekonomi & Kebijakan",seasonal_naive,Minggu,550.7692,731.817,69.8748,13
+"Politik, Ekonomi & Kebijakan",rata28,Minggu,492.3022,600.7231,58.7268,13
